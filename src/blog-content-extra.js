@@ -772,7 +772,7 @@ export const extraBlogPosts = {
       },
       de: {
         metaTitle: `Kinderarzt-Besuch Checkliste: Was mitbringen und fragen | Mamio Blog`,
-        metaDescription: `Eine praktische Checkliste für den Kinderarztbesuch: welche Aufzeichnungen du mitbringst, welche Fragen du stellst und wie du Trink-, Schlaf- und Windelverlauf schnell teilst.`,
+        metaDescription: `Checkliste für den Kinderarztbesuch: welche Aufzeichnungen du mitbringst, was du fragst und wie du Trink-, Schlaf- und Windelverlauf schnell teilst.`,
         title: `Kinderarzt-Besuch Checkliste: Was mitbringen und fragen`,
         date: `2026-10-07`,
         intro: `Arzttermine sind kurz und übermüdete Gehirne vergessen Dinge. Etwas Vorbereitung macht aus dem Termin ein echtes Gespräch: Du bringst ein klares Bild der letzten Tage und eine kurze Fragenliste mit, und die Ärztin oder der Arzt bekommt Kontext, den sie wirklich nutzen können.`,

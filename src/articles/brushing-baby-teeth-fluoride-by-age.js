@@ -94,7 +94,7 @@ export default {
     },
     de: {
       metaTitle: `Zähne putzen beim Baby: Wie viel Fluorid-Zahnpasta pro Alter? | Mamio`,
-      metaDescription: `Ab dem ersten Zahn putzen: Reiskorn bis 2 Jahre, erbsengroß von 2 bis 6, 1.000 ppm. Fluoridtabletten oder Zahnpasta, nicht beides. Dazu Fläschchen, Getränke und Unterschiede.`,
+      metaDescription: `Ab dem ersten Zahn putzen: Reiskorn bis 2 Jahre, erbsengroß von 2 bis 6, 1.000 ppm. Fluoridtabletten oder Zahnpasta, nicht beides. Plus Fläschchen, Getränke.`,
       title: `Zähne putzen beim Baby: Wie viel fluoridhaltige Zahnpasta in welchem Alter?`,
       date: `2026-11-07`,
       reviewed: `2026-11-07`,

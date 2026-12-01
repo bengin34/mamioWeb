@@ -205,7 +205,7 @@ export default {
     },
     fr: {
       metaTitle: `Poussée dentaire : remèdes utiles et à éviter | Mamio`,
-      metaDescription: `Gels, colliers d'ambre, granules homéopathiques, miel, anneaux congelés : ce que disent la FDA, l'AAP, le NHS et Santé.fr, et les gestes simples qui soulagent sans danger.`,
+      metaDescription: `Gels, colliers d'ambre, granules homéopathiques, miel, anneaux congelés : avis de la FDA, l'AAP, le NHS et Santé.fr, et les gestes sûrs qui soulagent.`,
       title: `Poussée dentaire : les remèdes qui aident et ceux à éviter`,
       date: `2026-11-07`,
       reviewed: `2026-11-07`,

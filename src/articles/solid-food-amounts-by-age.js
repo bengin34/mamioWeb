@@ -143,7 +143,7 @@ export default {
       ],
     },
     fr: {
-      metaTitle: `Diversification alimentaire : quantités et repas par âge, repères officiels`,
+      metaTitle: `Diversification alimentaire : quantités et repas par âge`,
       metaDescription: `Repas par jour et quantités de 4 à 12 mois selon Santé publique France et ameli : lait, viande ou poisson, eau, et pourquoi il ne faut jamais forcer bébé.`,
       title: `Diversification alimentaire : quelles quantités selon l'âge ?`,
       date: `2026-11-19`,
@@ -207,7 +207,7 @@ export default {
       ],
     },
     'pt-br': {
-      metaTitle: `Quanto o bebê deve comer por idade? Papas e refeições, segundo as fontes`,
+      metaTitle: `Quanto o bebê deve comer por idade? Papas e refeições`,
       metaDescription: `Papas por idade e quantidades de 6 a 12 meses segundo a SBP e o Ministério da Saúde: leite materno, ferro, água e por que não forçar o bebê a comer.`,
       title: `Quanto de comida o bebê deve comer por idade?`,
       date: `2026-11-19`,

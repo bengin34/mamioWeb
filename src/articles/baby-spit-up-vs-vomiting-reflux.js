@@ -316,7 +316,7 @@ export default {
       ],
     },
     tr: {
-      metaTitle: `Bebekte Kusma mı, Regürjitasyon mu? Normal Olan ve Doktora Gitme Zamanı`,
+      metaTitle: `Bebekte Kusma mı, Regürjitasyon mu? Ne Zaman Doktora Gidilmeli`,
       metaDescription: `Bebekte regürjitasyon ile kusma farkı, reflünün ne zaman azaldığı, emzirme sonrası neler yardımcı olur ve NHS ile AAP'nin sıraladığı uyarı işaretleri.`,
       title: `Bebekte kusma mı, regürjitasyon mu? Normal olan ve doktora gitme zamanı`,
       date: `2026-11-21`,
