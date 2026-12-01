@@ -158,7 +158,7 @@ export default {
       trackerCopy: `Relie ce guide à la page Mamio correspondante :`,
       hubTitle: `Guides soins bébé | Blog Mamio`,
       hubHeading: `Guides de soins pour bébé`,
-      hubDescription: `Des guides calmes et pratiques sur les repas du nouveau-né, l'allaitement, les biberons, les couches, le sommeil, la diversification et le suivi de santé, par le suivi bébé Mamio.`,
+      hubDescription: `Guides calmes et pratiques de Mamio : repas du nouveau-né, allaitement, biberons, couches, sommeil, diversification et suivi de santé.`,
       hubIntro: `Des lectures pratiques et sans pression pour parents fatigués : comment suivre les repas, les couches, le sommeil et la santé sans transformer les soins en paperasse.`,
       fallbackHomes: `Pages d'accueil traduites`,
       fallbackTrackers: `Suivis Mamio`,

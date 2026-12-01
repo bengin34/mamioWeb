@@ -82,7 +82,7 @@ export default {
       ],
     },
     de: {
-      metaTitle: `Wie viel Schlaf braucht ein Baby? Stunden nach Alter, Nacht und Nickerchen`,
+      metaTitle: `Wie viel Schlaf braucht ein Baby? Stunden nach Alter und Nickerchen`,
       metaDescription: `Neugeborene schlafen 16 bis 18 Stunden, laut CDC 14 bis 17 Stunden bis 3 Monate und 12 bis 16 mit 4 bis 12 Monaten. Nachtwachen, Abweichungen und sicherer Schlaf.`,
       title: `Wie viel Schlaf braucht ein Baby? Stunden nach Alter`,
       date: `2026-11-21`,
@@ -154,7 +154,7 @@ export default {
     },
     fr: {
       metaTitle: `Combien d'heures dort un bébé ? Durée de sommeil par âge`,
-      metaDescription: `Jusqu'à 20 heures par jour pour un nouveau-né selon ameli.fr, 12 à 16 heures de 4 à 12 mois selon la CDC. Nuit et siestes, réveils, variations, quand consulter, sommeil sûr.`,
+      metaDescription: `Jusqu'à 20 h par jour pour un nouveau-né (ameli.fr), 12 à 16 h de 4 à 12 mois (CDC). Nuit et siestes, réveils, quand consulter et sommeil sûr.`,
       title: `Combien d'heures dort un bébé ? Durée de sommeil par âge`,
       date: `2026-11-21`,
       reviewed: `2026-11-21`,

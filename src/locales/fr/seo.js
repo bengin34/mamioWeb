@@ -723,7 +723,7 @@ export default {
     slug: `exercices-massage-bebe`,
     shortTitle: `Exercices et massage bébé`,
     metaTitle: `Exercices et massage pour bébé : guide en appli | Mamio`,
-    metaDescription: `Exercices et massages illustrés selon l'âge : temps sur le ventre, pédalage, massage doux et progression étape par étape vers le quatre pattes, avec consignes de sécurité.`,
+    metaDescription: `Exercices et massages illustrés selon l'âge : temps sur le ventre, pédalage, massage doux et étapes vers le quatre pattes, avec consignes de sécurité.`,
     eyebrow: `Mouvement et massage de bébé`,
     title: `Des idées de mouvements doux pour chaque étape, du premier jour au quatre pattes.`,
     lead: `Mamio propose 16 exercices et étapes de massage illustrés, chacun avec l'âge adapté, des étapes claires et des consignes de sécurité, pour que le temps au sol soit un jeu plutôt qu'une incertitude.`,

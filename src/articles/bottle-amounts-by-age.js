@@ -155,8 +155,8 @@ export default {
       ],
     },
     fr: {
-      metaTitle: `Quantité de lait au biberon par âge : ce que disent les autorités de santé`,
-      metaDescription: `Quantité de lait par biberon et par jour selon l'âge, signes de faim et de rassasiement, pourquoi ne pas forcer à finir le biberon et quand consulter. Sources officielles.`,
+      metaTitle: `Quantité de lait au biberon par âge : repères officiels`,
+      metaDescription: `Quantité de lait par biberon et par jour selon l'âge, signes de faim et de satiété, pourquoi ne pas forcer à finir et quand consulter. Sources officielles.`,
       title: `Quelle quantité de lait donner à bébé au biberon selon l'âge ?`,
       date: `2026-11-18`,
       reviewed: `2026-11-18`,
@@ -227,7 +227,7 @@ export default {
       ],
     },
     'pt-br': {
-      metaTitle: `Quanto leite na mamadeira por idade? O que dizem SBP e Ministério da Saúde`,
+      metaTitle: `Quanto leite na mamadeira por idade? SBP e Ministério da Saúde`,
       metaDescription: `Volume por mamada e número de mamadas por idade segundo a SBP, sinais de fome e saciedade, por que não forçar a terminar a mamadeira e quando falar com o pediatra.`,
       title: `Quanto leite meu bebê deve tomar na mamadeira por idade?`,
       date: `2026-11-18`,
@@ -300,8 +300,8 @@ export default {
       ],
     },
     tr: {
-      metaTitle: `Bebek Biberonla Ne Kadar Mama İçmeli? Yaşa Göre Miktar ve Doyma İşaretleri`,
-      metaDescription: `AAP ve CDC'nin yaşa göre mama miktarları, Sağlık Bakanlığı kaynaklarının söyledikleri, açlık ve doyma işaretleri, biberonu bitirmeye zorlamama ve doktora ne zaman sorulur.`,
+      metaTitle: `Bebek Biberonla Ne Kadar Mama İçmeli? Yaşa Göre Miktarlar`,
+      metaDescription: `AAP ve CDC'ye göre yaşa göre mama miktarları, Sağlık Bakanlığı kaynakları, açlık ve doyma işaretleri, biberonu zorla bitirtmemek ve doktora danışma zamanı.`,
       title: `Bebeğim biberonla yaşına göre ne kadar mama içmeli?`,
       date: `2026-11-18`,
       reviewed: `2026-11-18`,

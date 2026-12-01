@@ -320,7 +320,7 @@ export default {
     },
     'pt-br': {
       metaTitle: `Dente nascendo ou doença? Febre, diarreia e sinais de alerta | Mamio`,
-      metaDescription: `A erupção dos dentes pode elevar um pouco a temperatura, mas febre e diarreia merecem atenção e avaliação. O que NHS, AAP e Ministério da Saúde dizem e quando chamar ajuda.`,
+      metaDescription: `Dentes nascendo podem elevar um pouco a temperatura, mas febre e diarreia pedem avaliação. O que dizem NHS, AAP e Ministério da Saúde e quando buscar ajuda.`,
       title: `Dente nascendo ou doença? Febre, diarreia, manchas na pele e sinais que pedem atendimento`,
       date: `2026-11-07`,
       reviewed: `2026-11-07`,

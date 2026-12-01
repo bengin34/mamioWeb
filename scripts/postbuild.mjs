@@ -319,7 +319,9 @@ ${items}
     </aside>`;
 }
 
-function renderBlogShell({ lang, siteLocale, title, description, canonical, alternates, ogType, jsonLd, body }) {
+function renderBlogShell({ lang, siteLocale, title: fullTitle, description, canonical, alternates, ogType, jsonLd, body }) {
+  // Search results cut titles around 70 chars; drop the brand suffix rather than the topic.
+  const title = fullTitle.length > 70 ? fullTitle.replace(/ \| [^|]*Mamio[^|]*$/, '') : fullTitle;
   const jsonLdTags = [].concat(jsonLd)
     .map((ld) => `  <script type="application/ld+json">${ld}</script>`)
     .join('\n');
