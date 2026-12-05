@@ -78,3 +78,6 @@ Sources opened: 32 of 32 (2026-11-28: 27; 2026-12-05: the four kindergesundheit-
 - NHS "baby sleeping bags are safer than swaddling" appears on the page in a co-sleeping context; kept as the page words it.
 
 Verdict: publish after fixes (done)
+
+## Cross-review follow-up 2026-12-05
+- tr, rewritten: any seizure, even a short one -> doctor urgently; not stopping in 3-5 min -> 112. Sources: MoH "Ateş ve Ateşli Çocuğa Yaklaşım" ("havale geçiriyor ... acil olarak, beklemeden doktora başvurmak gerekir"); Behçet Uz "Ateşli Havale" (3-5 min -> 112).

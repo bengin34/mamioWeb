@@ -50,6 +50,12 @@ Not opened: both mpedia.fr pages (HTTP 403), removed together with every claim t
 
 ## Open questions for a clinician (if any)
 - TR national book (May 2017) is the newest national text reached; tektiklabilgielinde.saglik.gov.tr did not resolve.
-- TR emergency source is a provincial health directorate page about drowning in general, not infant CPR. The article gives no CPR technique.
+- TR emergency source is a provincial health directorate page about drowning in general, not infant CPR. TR now gives the page's 5 breaths and 30:2 (see follow-up).
 
 Verdict: publish after fixes (done)
+
+## Cross-review follow-up 2026-12-05
+- tr, added: not breathing -> 5 initial breaths; no pulse either -> 30:2. Source: Sinop İl Sağlık Müdürlüğü ("5 başlangıç solunumu"; "30 göğüs kompresyonu ... 2 yapay solunum").
+- fr, added: not breathing normally -> mouth-to-mouth then chest compressions. Source: mpedia (AFPA); the page says "si vous êtes formés". No ratio given in the article (mpedia 15:2 for all).
+- pt-br, added: not breathing -> mouth-to-mouth and chest massage. Source: Secretaria de Saúde de Alagoas, quoting the fire service ("aplique a técnica de respiração boca a boca e massageie o tórax").
+- Clinician question: infant CPR ratios differ between sources (TR 30:2, FR 15:2).

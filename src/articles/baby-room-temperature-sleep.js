@@ -450,7 +450,7 @@ export default {
             `Uykuya meyil veya zor uyandırılma, nefes almada ya da yutmada güçlük, mor lekeler, ense sertliği veya kabarık bıngıldak: gecikmeden doktora`,
             `Sürekli kusma veya ishal: gecikmeden doktora`,
             `Sıcakta hızlı nefes, hızlı nabız veya bilinç kaybı: acil yardım al, 112'yi ara`,
-            `Havale 3-5 dakikada durmazsa 112'yi ara`,
+            `Havale (nöbet) geçirirse, kısa sürüp geçse bile, beklemeden acil olarak doktora başvur; 3-5 dakikada durmazsa 112'yi ara`,
           ],
         },
       ],
@@ -489,6 +489,11 @@ export default {
           publisher: `T.C. Sağlık Bakanlığı, Behçet Uz Çocuk Hastanesi`,
           title: `Ateşli Havale (Febril Konvulsiyon)`,
           url: `https://behcetuzch.saglik.gov.tr/TR-107618/atesli-havale-febril-konvulsiyon.html`,
+        },
+        {
+          publisher: `T.C. Sağlık Bakanlığı`,
+          title: `Ateş ve Ateşli Çocuğa Yaklaşım`,
+          url: `https://dosyahastane.saglik.gov.tr/Eklenti/2991/0/ates-ve-atesli-cocuga-yaklasimpdf.pdf`,
         },
         {
           publisher: `T.C. Sağlık Bakanlığı, Kırklareli Eğitim ve Araştırma Hastanesi`,

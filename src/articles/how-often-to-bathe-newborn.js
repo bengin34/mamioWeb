@@ -137,7 +137,7 @@ export default {
         },
         {
           title: `Les règles de sécurité`,
-          body: `Ne laissez jamais votre enfant seul dans son bain, même s'il tient assis ou s'il a déjà 2 ou 3 ans. Un bébé peut se noyer en quelques minutes, sans un bruit, même dans quelques centimètres d'eau. Les autres risques signalés par ameli.fr sont les brûlures et l'hypothermie, avec un bain trop froid ou trop long. En cas de noyade, appelez immédiatement le 15 (SAMU) ou le 112.`,
+          body: `Ne laissez jamais votre enfant seul dans son bain, même s'il tient assis ou s'il a déjà 2 ou 3 ans. Un bébé peut se noyer en quelques minutes, sans un bruit, même dans quelques centimètres d'eau. Les autres risques signalés par ameli.fr sont les brûlures et l'hypothermie, avec un bain trop froid ou trop long. En cas de noyade, appelez immédiatement le 15 (SAMU) ou le 112. Si l'enfant ne respire pas normalement, commencez sans attendre le bouche-à-bouche puis les compressions thoraciques, comme l'explique mpedia, le site de l'Association française de pédiatrie ambulatoire.`,
           list: [`Tenez toujours votre bébé d'une main quand vous attrapez quelque chose`, `Si vous devez quitter la pièce, enveloppez-le dans une serviette et emmenez-le`, `Préparez thermomètre, produit lavant, serviette et vêtements à portée de main`, `Éteignez votre téléphone`, `Retirez vos bijoux et lavez-vous les mains`],
         },
         {
@@ -161,6 +161,7 @@ export default {
         { publisher: `AAP / HealthyChildren.org`, title: `Bathing Your Baby`, url: `https://www.healthychildren.org/English/ages-stages/baby/bathing-skin-care/Pages/Bathing-Your-Newborn.aspx` },
         { publisher: `NHS Best Start in Life`, title: `Bathing your baby`, url: `https://www.nhs.uk/best-start-in-life/baby/baby-basics/caring-for-your-baby/bathing-your-baby/` },
         { publisher: `Assurance Maladie (ameli.fr)`, title: `Fortes chaleurs : un risque de noyade augmenté`, url: `https://www.ameli.fr/assure/sante/themes/canicule-chaleur/chaleur-noyade` },
+        { publisher: `mpedia (AFPA)`, title: `Baignade et premiers secours, comment éviter la noyade`, url: `https://www.mpedia.fr/art-noyade-les-premiers-gestes-adopter/` },
       ],
     },
     'pt-br': {
@@ -186,7 +187,7 @@ export default {
         },
         {
           title: `Segurança na hora do banho`,
-          body: `Nunca deixe o bebê sozinho na banheira. O Ministério da Saúde lembra que mesmo um nível baixo de água pode causar afogamento. Se a campainha ou o telefone tocar, a AAP orienta levar o bebê junto. Em caso de afogamento, ligue imediatamente para o SAMU, no 192.`,
+          body: `Nunca deixe o bebê sozinho na banheira. O Ministério da Saúde lembra que mesmo um nível baixo de água pode causar afogamento. Se a campainha ou o telefone tocar, a AAP orienta levar o bebê junto. Em caso de afogamento, ligue imediatamente para o SAMU, no 192. Se a criança não estiver respirando, a Secretaria de Saúde de Alagoas orienta fazer respiração boca a boca e massagem no tórax enquanto o socorro não chega.`,
           list: [`Mantenha uma mão no bebê o tempo todo (AAP)`, `Deixe tudo o que vai usar à mão antes de começar`, `Não use assentos de banho, que podem tombar (AAP)`, `Mantenha a criança longe de baldes e tanques com água`],
         },
         {
@@ -211,6 +212,7 @@ export default {
         { publisher: `Ministério da Saúde`, title: `Acidentes na infância: 90% podem ser evitados com medidas simples de prevenção`, url: `https://www.gov.br/saude/pt-br/assuntos/noticias/2022/agosto/acidentes-na-infancia-90-podem-ser-evitados-com-medidas-simples-de-prevencao` },
         { publisher: `AAP / HealthyChildren.org`, title: `Bathing Your Baby`, url: `https://www.healthychildren.org/English/ages-stages/baby/bathing-skin-care/Pages/Bathing-Your-Newborn.aspx` },
         { publisher: `Ministério da Saúde`, title: `SAMU 192`, url: `https://www.gov.br/saude/pt-br/composicao/saes/samu-192` },
+        { publisher: `Secretaria de Estado da Saúde de Alagoas`, title: `Hospital da Criança de Alagoas e Corpo de Bombeiros orientam pais sobre como agir em caso de afogamento`, url: `https://www.saude.al.gov.br/hospital-da-crianca-de-alagoas-e-corpo-de-bombeiros-orientam-pais-sobre-como-agir-em-caso-de-afogamento/` },
       ],
     },
     tr: {
@@ -236,7 +238,7 @@ export default {
         },
         {
           title: `Banyoda güvenlik kuralları`,
-          body: `Küvetteki bebeğin yanında her zaman bir yetişkin olmalı. Türkiye Milli Pediatri Derneği'nin sitesinde yer alan güvenlik kontrol listesine göre çocuklar birkaç dakika içinde, birkaç parmak derinliğindeki suda boğulabilir. Bebeğini bir an bile yalnız bırakma. Sudan çıkan bebek hiç yanıt vermiyorsa hemen 112'yi ara ya da yanındaki birine arat.`,
+          body: `Küvetteki bebeğin yanında her zaman bir yetişkin olmalı. Türkiye Milli Pediatri Derneği'nin sitesinde yer alan güvenlik kontrol listesine göre çocuklar birkaç dakika içinde, birkaç parmak derinliğindeki suda boğulabilir. Bebeğini bir an bile yalnız bırakma. Sudan çıkan bebek hiç yanıt vermiyorsa hemen 112'yi ara ya da yanındaki birine arat. Nefes almıyorsa ekipleri beklemeden suni solunuma başla: Sinop İl Sağlık Müdürlüğü önce 5 başlangıç solunumu, nabız da yoksa 30 kalp masajı ve 2 solunum döngüsü öneriyor.`,
           list: [`Elin hep bebeğinin üzerinde olsun (AAP)`, `Kapı ya da telefon için kalkman gerekirse bebeği yanına al (AAP)`, `Küvete kaymayı önleyen bir örtü koy`, `Elektrikli aletleri banyonun dışında veya fişi çekili ve sudan uzakta tut`, `Banyo oturağı kullanma, devrilebilir (AAP)`],
         },
         {
