@@ -1,8 +1,8 @@
-# baby-room-temperature-sleep: fact-check 2026-11-28
+# baby-room-temperature-sleep: fact-check 2026-12-05
 
-Sources opened: 27 of 31 (all four kindergesundheit-info.de pages returned HTTP 502 on 5 attempts, WebFetch and curl; DGKJ opened instead). Claims checked: ~90. Changed: 14. Removed: 4.
+Sources opened: 32 of 32 (2026-11-28: 27; 2026-12-05: the four kindergesundheit-info.de pages, now HTTP 200, plus 116117.de). Claims checked: ~105. Changed: 20 (14 on 11-28, 6 on 12-05). Removed: 4.
 
-**DE is BLOCKED for the kindergesundheit-info.de claims** (host: www.kindergesundheit-info.de, "Es ist ein Fehler aufgetreten - BIÖG" error page). Not verified from snippets. German text left unchanged except a DGKJ source added.
+2026-12-05 re-run: every German claim verified on the opened pages. Other languages: all other source URLs return 200; text spot-checked on NHS SIDS, Lullaby Trust, ameli (sleep), Sivas, DGKJ. The rest was not re-read.
 
 ## Claims by language
 | Lang | Claim | Source | Status |
@@ -24,7 +24,20 @@ Sources opened: 27 of 31 (all four kindergesundheit-info.de pages returned HTTP 
 | en | 999: stiff neck, glass-test rash, first fit, cold hands/feet, blue/grey/pale/blotchy, drowsy, agitated/confused, breathing, not responding | NHS fever in children (999 list) | ok; list completed (light sensitivity, cold hands/feet, lips or tongue) |
 | en | "floppy" as 999 sign | Not on the NHS page | removed (replaced by "not interested in feeding") |
 | en | Heatstroke signs, 999 | NHS heat exhaustion and heatstroke | ok |
-| de | 18 C; sleeping bag, neck opening; diaper+pyjama; no Mützchen; no fur; shoulder blades; hot nights; parents' room; smoking; family bed; fever 38 C 0-3 months; pauses 15 s; 112; 116 117 | kindergesundheit-info.de (4 pages) | BLOCKED, not re-verified (draft notes quotes not re-opened) |
+| de | 18 C optimal/ideal room temperature | kg-info Schlafumgebung: "Die optimale Raumtemperatur fürs Schlafen liegt bei 18 Grad Celsius"; Kindstod | ok |
+| de | Sleeping bag, neck opening not larger than head; diaper + pyjama, also when ill; no cap at home/in bed; no fur | Schlafumgebung; Kindstod: "genügen Windel und Schlafanzug" | ok |
+| de | Check between shoulder blades; cool hands/feet normal; undress if sweating, even asleep | Schlafumgebung; Kindstod | ok |
+| de | Less clothing on hot days; cool bedroom, coolest room; no direct sun | Hitzeschutz: "Ihr Baby oder Kleinkind sollte im kühlsten Zimmer der Wohnung schlafen" | ok |
+| de | Drinking in heat "depends on age and feeding" | Hitzeschutz: "gestillte Babys häufiger angelegt ... Flasche häufiger angeboten" | rewritten |
+| de | Back in first year; cot in parents' room, flat; no smoking | Schlafumgebung; Kindstod | ok |
+| de | Family bed linked to higher SIDS risk | Kindstod; DGKJ: "aber immer im eigenen Bett" | rewritten (DGKJ advice added) |
+| de | 0-3 months 38 C; floppy, not drinking, skin colour, also below 38 | Fieber: "auch schon bei einer Temperatur unter 38 °Celsius" | rewritten ("teilnahmslos" added) |
+| de | Blue around mouth/face: 112 | Kindstod: urgent doctor visit; 112 added per skill (stricter) | ok |
+| de | Breathing pauses over 15 s | Kindstod, also "kürzere Atempausen mit starker Blässe oder blauen Lippen" | rewritten (completed) |
+| de | Other warning signs (sweating, pallor, spots, hard to wake, vomiting, feeding, shrill cry; fever >1 day, 12 h no urine etc.) | Kindstod; Fieber "Wann bei Fieber ein Arztbesuch dringend ist" | added (list was incomplete) |
+| de | Febrile seizure: 112 only "when in doubt" | Fieber: "möglichst rasch ein Arzt oder eine Ärztin über den Notruf verständigt werden" | rewritten (was weaker than source) |
+| de | When unsure, doctor or 112 | Hitzeschutz; Fieber | ok |
+| de | 116 117 out of hours, non-life-threatening | 116117.de (not on the kg-info pages) | ok (source added) |
 | de | UK 16-20 + thermometer | NHS SIDS | ok |
 | de | Sleeping bag better than duvet; back; parents' room, own bed; room under 20 C in cold season | DGKJ "Schlafsack", "Rückenlage", "Elternschlafzimmer, aber im eigenen Bett" | ok (source added) |
 | fr | 18-20 C, aired daily; surpyjama/gigoteuse; no sheet/duvet; neck sweat; avoid layering; back flat; own bed; no smoking | ameli "Comment bien coucher un bébé ?" | ok |
@@ -47,10 +60,13 @@ Sources opened: 27 of 31 (all four kindergesundheit-info.de pages returned HTTP 
 | tr | Seizure >3-5 min -> 112 | Behçet Uz "Ateşli Havale" | ok |
 | tr | Heat: fast breathing, pulse, loss of consciousness | Esenler; Kırklareli EAH (go to facility; 112 not stated, added per skill rule) | ok |
 | tr | "başının örtülmemesine dikkat et" (unclear) | Sivas + AAP hat | rewritten |
+| en | Formula-fed babies in heat: AAP extra formula only | Lullaby Trust: "the NHS recommends giving your baby a little cooled boiled water" | rewritten (difference noted) |
+| all | NHS SIDS source: URL now redirects, title changed | nhs.uk/baby/caring-for-a-newborn/sudden-infant-death-syndrome-sids/ | updated |
 | en, tr, fr, de | Mamio CTA: sleep session with start/end, same timeline as feeds/diapers, no account, on-device | Product facts | not re-checked beyond unchanged text |
 
 ## Local vs global differences
-- Room temperature: UK 16-20, DE 18 (unverified here), FR 18-20, TR 20-22 (one hospital page; Behçet Uz says 21-22 for a feverish baby), BR no number. Each language states its local figure and says others differ.
+- Room temperature: UK 16-20, DE 18 (verified 2026-12-05; DGKJ: under 20 in the cold season), FR 18-20, TR 20-22 (one hospital page; Behçet Uz says 21-22 for a feverish baby), BR no number. Each language states its local figure and says others differ.
+- Formula-fed babies in heat: AAP says extra formula, Lullaby Trust/NHS add cooled boiled water (noted in EN).
 - AAP says no water in first 6 months; ameli says offer water hourly to children. The FR text now flags this.
 
 ## Open questions for a clinician (if any)
@@ -58,4 +74,4 @@ Sources opened: 27 of 31 (all four kindergesundheit-info.de pages returned HTTP 
 - BR fever threshold (PE state page) and hydration advice (PR hospital, 2010) are state-level and not baby-specific.
 - NHS "baby sleeping bags are safer than swaddling" appears on the page in a co-sleeping context; kept as the page words it.
 
-Verdict: do not publish yet (DE: kindergesundheit-info.de unreachable, re-run DE check when the host answers; en, fr, pt-br, tr publish after fixes (done))
+Verdict: publish after fixes (done)

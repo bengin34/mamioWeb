@@ -1,4 +1,4 @@
-// Researched article: baby room temperature for sleep and how to dress a baby (recommended temperature per country, overheating checks, sleeping bag and clothing, hot nights, safe sleep rules, when to get medical help) (NHS, The Lullaby Trust, AAP / HealthyChildren.org, kindergesundheit-info.de, ameli.fr, Sociedade Brasileira de Pediatria, Ministério da Saúde and state health bodies, T.C. Sağlık Bakanlığı hospitals). Official numbers differ by country and the text says so. Sources opened 2026-11-28.
+// Researched article: baby room temperature for sleep and how to dress a baby (recommended temperature per country, overheating checks, sleeping bag and clothing, hot nights, safe sleep rules, when to get medical help) (NHS, The Lullaby Trust, AAP / HealthyChildren.org, kindergesundheit-info.de, ameli.fr, Sociedade Brasileira de Pediatria, Ministério da Saúde and state health bodies, T.C. Sağlık Bakanlığı hospitals). Official numbers differ by country and the text says so. Sources opened 2026-11-28, re-checked 2026-12-05.
 export default {
   relatedPageId: 'sleep',
   slugs: {
@@ -13,8 +13,8 @@ export default {
       metaTitle: `Baby Room Temperature for Sleep: How to Dress Your Baby`,
       metaDescription: `Recommended baby room temperature, how to dress your baby for sleep, how to check for overheating, hot nights, safe sleep rules and when to get medical help.`,
       title: `Baby room temperature for sleep: what to aim for and what your baby should wear`,
-      date: `2026-11-28`,
-      reviewed: `2026-11-28`,
+      date: `2026-12-05`,
+      reviewed: `2026-12-05`,
       intro: `The NHS and The Lullaby Trust advise a room of about 16 to 20°C for a sleeping baby. Overheating raises the risk of sudden infant death syndrome (SIDS), so temperature and clothing belong together. Other countries give somewhat different numbers, and the AAP page we opened gives no number at all. Below: how to dress your baby, how to check them, what to do on hot nights, the safe sleep basics and when to get help.`,
       sections: [
         {
@@ -31,7 +31,7 @@ export default {
         },
         {
           title: `Hot nights`,
-          body: `If the room is hard to cool, The Lullaby Trust suggests lighter bedding and clothing, and opening the door and a window if it is safe. A fan can help, but do not aim it directly at your baby.\n\nOn hot days the AAP says babies, especially in the first 6 months, should not be given water; instead, babies fed expressed breast milk can have extra breast milk and formula-fed babies extra formula. Ask your doctor or health visitor if you are unsure about feeds in a heatwave.`,
+          body: `If the room is hard to cool, The Lullaby Trust suggests lighter bedding and clothing, and opening the door and a window if it is safe. A fan can help, but do not aim it directly at your baby.\n\nOn hot days the AAP says babies, especially in the first 6 months, should not be given water; instead, babies fed expressed breast milk can have extra breast milk and formula-fed babies extra formula. UK advice differs for formula-fed babies: The Lullaby Trust says the NHS recommends also giving them a little cooled boiled water. Ask your doctor or health visitor if you are unsure about feeds in a heatwave.`,
         },
         {
           title: `Safe sleep basics`,
@@ -75,8 +75,8 @@ export default {
       sources: [
         {
           publisher: `NHS`,
-          title: `Reduce the risk of sudden infant death syndrome (SIDS) - NHS`,
-          url: `https://www.nhs.uk/baby/caring-for-a-newborn/reduce-the-risk-of-sudden-infant-death-syndrome/`,
+          title: `Sudden infant death syndrome (SIDS) - NHS`,
+          url: `https://www.nhs.uk/baby/caring-for-a-newborn/sudden-infant-death-syndrome-sids/`,
         },
         {
           publisher: `The Lullaby Trust`,
@@ -109,8 +109,8 @@ export default {
       metaTitle: `Raumtemperatur Baby: Wie warm zum Schlafen und was anziehen?`,
       metaDescription: `Welche Raumtemperatur fürs Baby beim Schlafen ideal ist, Schlafsack und Kleidung, Schwitzen prüfen, heiße Nächte, sicherer Schlaf und wann zum Arzt.`,
       title: `Raumtemperatur fürs Baby: Wie warm es beim Schlafen sein sollte und was dein Baby trägt`,
-      date: `2026-11-28`,
-      reviewed: `2026-11-28`,
+      date: `2026-12-05`,
+      reviewed: `2026-12-05`,
       intro: `Das Portal kindergesundheit-info.de nennt 18 Grad Celsius als optimale Raumtemperatur zum Schlafen. In anderen Ländern gelten etwas andere Werte, in Großbritannien zum Beispiel 16 bis 20 Grad. Hier liest du, was dein Baby nachts trägt, wie du Überwärmung bemerkst, was an heißen Tagen hilft und wann du Hilfe holen solltest.`,
       sections: [
         {
@@ -127,7 +127,7 @@ export default {
         },
         {
           title: `Heiße Tage und Nächte`,
-          body: `Im Sommer und besonders an Hitzetagen und in Hitzenächten braucht dein Baby noch weniger Kleidung. Halte die Wohnung und vor allem den Schlafraum möglichst kühl; dein Baby sollte im kühlsten Zimmer schlafen. Direkte Sonne sollte es ganz meiden.\n\nWie viel dein Baby bei Hitze trinken soll, hängt von Alter und Ernährung ab. Frag dazu deine Kinderarztpraxis oder Hebamme.`,
+          body: `Im Sommer und besonders an Hitzetagen und in Hitzenächten braucht dein Baby noch weniger Kleidung. Halte die Wohnung und vor allem den Schlafraum möglichst kühl; dein Baby sollte im kühlsten Zimmer schlafen. Direkte Sonne sollte es ganz meiden.\n\nBei großer Hitze solltest du ein gestilltes Baby häufiger anlegen und einem Flaschenkind häufiger die Flasche anbieten. Wenn du unsicher bist, frag deine Kinderarztpraxis oder Hebamme.`,
         },
         {
           title: `Regeln für sicheren Schlaf`,
@@ -137,7 +137,7 @@ export default {
             `Das Babybett steht im ersten Jahr im Elternschlafzimmer; Bett und Matratze sind eben, nicht schräg`,
             `Schlafsack statt Decke`,
             `Das Kind schläft auf keinen Fall in einem Raum, in dem geraucht wird; vermeide Rauchen in der Schwangerschaft und im ersten Jahr`,
-            `Studien deuten darauf hin, dass das Schlafen im Familienbett mit einem erhöhten SIDS-Risiko verbunden ist`,
+            `Studien deuten darauf hin, dass das Schlafen im Familienbett mit einem erhöhten SIDS-Risiko verbunden ist; die DGKJ rät: Elternschlafzimmer ja, aber im eigenen Bett`,
           ],
         },
         {
@@ -145,10 +145,12 @@ export default {
           body: `Im Notfall wähle 112. Außerhalb der Praxiszeiten ist für nicht lebensbedrohliche Beschwerden der ärztliche Bereitschaftsdienst unter 116 117 erreichbar. Wenn du unsicher bist, geh rasch zur Ärztin oder zum Arzt oder rufe 112.`,
           list: [
             `Dein Baby ist 0 bis 3 Monate alt und hat 38 Grad oder mehr: ärztlich abklären`,
-            `Es wirkt sehr schlapp, will nicht trinken oder seine Hautfarbe verändert sich, auch bei weniger als 38 Grad: ärztlich abklären`,
+            `Es wirkt sehr schlapp, wirkt teilnahmslos, will nicht trinken oder seine Hautfarbe verändert sich, auch bei weniger als 38 Grad: ärztlich abklären`,
             `Es wird um den Mund oder im ganzen Gesicht blau: Notruf 112`,
-            `Du beobachtest im Schlaf Atempausen von mehr als 15 Sekunden: ärztlich abklären, bei Atemnot oder fehlender Reaktion 112`,
-            `Bei einem Fieberkrampf im Zweifel den Notarzt unter 112 rufen`,
+            `Du beobachtest im Schlaf Atempausen von mehr als 15 Sekunden oder kürzere mit starker Blässe oder blauen Lippen: dringend ärztlich abklären, bei Atemnot oder fehlender Reaktion 112`,
+            `Dein Baby schwitzt im Schlaf ungewöhnlich stark, ist auffallend blass, hat auffallende Hautflecken, lässt sich schwer wecken, erbricht häufig, verschluckt sich, hat Probleme beim Trinken oder verweigert die Nahrung, hat Fieber ohne erkennbare Ursache oder schreit auffallend schrill und lässt sich nicht beruhigen: dringend zur Ärztin oder zum Arzt`,
+            `Fieber länger als einen Tag (bis 2 Jahre), Durchfall, Erbrechen, Bauchschmerzen, Hautausschlag, erschwertes Atmen, Nackensteife oder 12 Stunden kein Urin bei einem fiebernden Kind: ärztlich abklären`,
+            `Fieberkrampf: möglichst rasch über den Notruf 112 ärztliche Hilfe holen und das Kind danach unverzüglich untersuchen lassen`,
           ],
         },
       ],
@@ -190,13 +192,18 @@ export default {
         },
         {
           publisher: `NHS`,
-          title: `Reduce the risk of sudden infant death syndrome (SIDS) - NHS`,
-          url: `https://www.nhs.uk/baby/caring-for-a-newborn/reduce-the-risk-of-sudden-infant-death-syndrome/`,
+          title: `Sudden infant death syndrome (SIDS) - NHS`,
+          url: `https://www.nhs.uk/baby/caring-for-a-newborn/sudden-infant-death-syndrome-sids/`,
         },
         {
           publisher: `DGKJ`,
           title: `Sicherer Babyschlaf: Tipps zum Schutz vor plötzlichem Kindstod`,
           url: `https://www.dgkj.de/eltern/dgkj-elterninformationen/elterninfo-sicherer-schlaf`,
+        },
+        {
+          publisher: `116117.de (Kassenärztliche Bundesvereinigung)`,
+          title: `116117.de - Der ärztliche Bereitschaftsdienst (medizinischer Notdienst)`,
+          url: `https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php`,
         },
       ],
     },
@@ -204,8 +211,8 @@ export default {
       metaTitle: `Température chambre bébé : combien pour dormir et comment l'habiller`,
       metaDescription: `Température de la chambre de bébé, gigoteuse et vêtements, vérifier qu'il n'a pas trop chaud, nuits de canicule, couchage sûr et quand appeler le 15.`,
       title: `Température de la chambre de bébé : quelle valeur viser et comment l'habiller pour dormir`,
-      date: `2026-11-28`,
-      reviewed: `2026-11-28`,
+      date: `2026-12-05`,
+      reviewed: `2026-12-05`,
       intro: `L'Assurance Maladie (ameli.fr) indique que la chambre doit garder une température de 18 à 20 °C. D'autres pays donnent des valeurs un peu différentes, par exemple 16 à 20 °C au Royaume-Uni. Voici comment habiller votre bébé, vérifier qu'il n'a pas trop chaud, gérer les nuits de canicule et savoir quand demander de l'aide.`,
       sections: [
         {
@@ -284,8 +291,8 @@ export default {
         },
         {
           publisher: `NHS`,
-          title: `Reduce the risk of sudden infant death syndrome (SIDS) - NHS`,
-          url: `https://www.nhs.uk/baby/caring-for-a-newborn/reduce-the-risk-of-sudden-infant-death-syndrome/`,
+          title: `Sudden infant death syndrome (SIDS) - NHS`,
+          url: `https://www.nhs.uk/baby/caring-for-a-newborn/sudden-infant-death-syndrome-sids/`,
         },
         {
           publisher: `kindergesundheit-info.de (BIÖG)`,
@@ -303,8 +310,8 @@ export default {
       metaTitle: `Temperatura do quarto do bebê: como vestir para dormir`,
       metaDescription: `Temperatura do quarto do bebê, quantas camadas de roupa, sinais de superaquecimento, noites quentes, sono seguro e quando procurar atendimento.`,
       title: `Temperatura do quarto do bebê: como vestir para dormir sem superaquecer`,
-      date: `2026-11-28`,
-      reviewed: `2026-11-28`,
+      date: `2026-12-05`,
+      reviewed: `2026-12-05`,
       intro: `Nas páginas oficiais brasileiras que consultamos não há um número único para a temperatura do quarto. A Sociedade Brasileira de Pediatria (SBP) orienta vestir o bebê de acordo com a temperatura do ambiente e evitar o excesso de roupa. Serviços de outros países dão faixas próprias, como 16 a 20 °C no Reino Unido, pensadas para outro clima. Veja como vestir, o que observar, o que fazer no calor e quando buscar ajuda.`,
       sections: [
         {
@@ -392,8 +399,8 @@ export default {
         },
         {
           publisher: `NHS`,
-          title: `Reduce the risk of sudden infant death syndrome (SIDS) - NHS`,
-          url: `https://www.nhs.uk/baby/caring-for-a-newborn/reduce-the-risk-of-sudden-infant-death-syndrome/`,
+          title: `Sudden infant death syndrome (SIDS) - NHS`,
+          url: `https://www.nhs.uk/baby/caring-for-a-newborn/sudden-infant-death-syndrome-sids/`,
         },
       ],
     },
@@ -401,8 +408,8 @@ export default {
       metaTitle: `Bebek Odası Sıcaklığı Kaç Derece Olmalı? Uykuda Giydirme`,
       metaDescription: `Bebek odası sıcaklığı, uykuda bebeği nasıl giydireceğin, aşırı ısınma belirtileri, sıcak geceler, güvenli uyku kuralları ve ne zaman doktora gidileceği.`,
       title: `Bebek odası sıcaklığı: uyku için kaç derece, bebeğini nasıl giydirmelisin?`,
-      date: `2026-11-28`,
-      reviewed: `2026-11-28`,
+      date: `2026-12-05`,
+      reviewed: `2026-12-05`,
       intro: `Sağlık Bakanlığı'na bağlı Sivas Numune Hastanesi bebek odası için ideal sıcaklığı 20-22 derece olarak veriyor. Başka ülkelerde farklı değerler kullanılıyor; örneğin İngiltere'de 16-20 derece öneriliyor. Aşağıda giydirme, kontrol, sıcak geceler, güvenli uyku ve ne zaman yardım alman gerektiği var.`,
       sections: [
         {
@@ -501,8 +508,8 @@ export default {
         },
         {
           publisher: `NHS`,
-          title: `Reduce the risk of sudden infant death syndrome (SIDS) - NHS`,
-          url: `https://www.nhs.uk/baby/caring-for-a-newborn/reduce-the-risk-of-sudden-infant-death-syndrome/`,
+          title: `Sudden infant death syndrome (SIDS) - NHS`,
+          url: `https://www.nhs.uk/baby/caring-for-a-newborn/sudden-infant-death-syndrome-sids/`,
         },
       ],
     },

@@ -23,6 +23,11 @@ import whenToStartSolids from './when-to-start-solids.js';
 import babyConstipationSignsWhenToCall from './baby-constipation-signs-when-to-call.js';
 import diaperRashCareWhenToCall from './diaper-rash-care-when-to-call.js';
 import whenCanBabiesDrinkWater from './when-can-babies-drink-water.js';
+import breastMilkStorage from './breast-milk-storage.js';
+import babyRoomTemperatureSleep from './baby-room-temperature-sleep.js';
+import newbornJaundiceWhenToCall from './newborn-jaundice-when-to-call.js';
+import umbilicalCordStumpCare from './umbilical-cord-stump-care.js';
+import howOftenToBatheNewborn from './how-often-to-bathe-newborn.js';
 
 // Researched long-form guides. Each article lives in its own file and carries
 // every language it is published in (en, de, fr, pt-br, tr) plus its sources.
@@ -80,4 +85,9 @@ export const articles = {
   'baby-constipation-signs-when-to-call': babyConstipationSignsWhenToCall,
   'diaper-rash-care-when-to-call': diaperRashCareWhenToCall,
   'when-can-babies-drink-water': whenCanBabiesDrinkWater,
+  'breast-milk-storage': breastMilkStorage,
+  'baby-room-temperature-sleep': babyRoomTemperatureSleep,
+  'newborn-jaundice-when-to-call': newbornJaundiceWhenToCall,
+  'umbilical-cord-stump-care': umbilicalCordStumpCare,
+  'how-often-to-bathe-newborn': howOftenToBatheNewborn,
 };
