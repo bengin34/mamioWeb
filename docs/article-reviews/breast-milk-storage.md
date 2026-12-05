@@ -1,4 +1,24 @@
-# breast-milk-storage: fact-check 2026-11-28
+# breast-milk-storage: fact-check 2026-12-05
+
+## 2026-12-05 re-check (German pages back)
+Sources opened: 16 in total (14 on 2026-11-28 plus kindergesundheit-info.de x2). Claims restored: 8. Still removed: 2 (Kita name label; funnel size help by midwife). All 16 source URLs of the article re-requested: 15 returned 200 to curl; CDC refused curl (403), it opened via WebFetch.
+Spot-check of other languages: CDC page re-read, time limits unchanged. The rest were checked for HTTP status only, their text was not re-read.
+
+K1 = https://www.kindergesundheit-info.de/themen/ernaehrung/alltagstipps/stillen/hygiene-bei-muttermilch/
+K2 = https://www.kindergesundheit-info.de/themen/ernaehrung/alltagstipps/stillen/berufstaetigkeit/ (supports: keep pumped milk cooled at work and on the way home)
+
+| Lang | Restored claim | Quote (K1) | Status |
+|---|---|---|---|
+| de | 25-32 °C max 4 h | "Bei 25 bis 32 °C sind es maximal 4 Stunden." | restored |
+| de | Gefrierfach -15 °C max 2 wk | "die Gefrierfächer im Kühlschrank (-15 °C) nur für eine Lagerung von maximal 2 Wochen" | restored |
+| de | Cool bag 24 h at 15 °C; precool, keep shut | "bei 15 °Celsius bis zu 24 Stunden transportiert werden. Die Milch möglichst vorkühlen und die Kühltasche beim Transport nicht öffnen" | restored |
+| de | Unsuitable containers; sturdy closed bags | "Eisbeutel oder normale Tiefkühlbeutel ... eignen sich deshalb nicht"; "Marmeladengläser oder Babybreigläser sollten nicht verwendet werden"; "stabil und gut verschlossen" | restored |
+| de | Date, smudge-proof | "wischfest auf den Muttermilchflaschen bzw. -beuteln vermerkt" | restored |
+| de | Swirl gently | "Ein leichtes Schwenken der Flasche hilft das eventuell aufgerahmte Fett zu verteilen." | restored |
+| de | Microwave heats unevenly | "wegen der ungleichmäßigen Erhitzung keinesfalls in der Mikrowelle" | restored |
+| de | Pump prescription, only if mother or baby ill | "Wenn Sie oder ihr Baby krank sind ... Rezept ... In diesem Fall werden die Kosten ... übernommen." | restored (with condition) |
+
+## First pass 2026-11-28 (de "removed" rows superseded above)
 
 Sources opened: 14 (kindergesundheit-info.de x2 returned HTTP 502 in WebFetch and curl, so they are NOT verified and were dropped; web.archive.org blocked). Claims checked: ~95. Changed: 17. Removed: 9.
 
@@ -34,4 +54,4 @@ Sources opened: 14 (kindergesundheit-info.de x2 returned HTTP 502 in WebFetch an
 ## Open questions for a clinician (if any)
 - None clinical. TR relies on provincial hospital pages that disagree in places (İslahiye).
 
-Verdict: do not publish yet. de has only 1 opened official source (needs >=3; check-article fails "de.sources < 3"). kindergesundheit-info.de (hygiene-bei-muttermilch, berufstaetigkeit) was down (502). When back, re-open, re-add as sources and optionally restore the removed K-only claims (25-32C 4 h, Gefrierfach 2 wk, Kühltasche 24 h, container list) only if the quotes are there. en, fr, pt-br, tr are publish-ready after fixes.
+Verdict: publish after fixes (done). de now has 3 opened official sources; en, fr, pt-br, tr unchanged apart from dates.

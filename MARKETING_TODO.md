@@ -11,10 +11,14 @@ Skills for every task: see the web rules in the shared AGENTS.md (`ecc:seo` alwa
 
 - [x] MEN-1054: 3 guides (baby sleep needs by age, fever when to call the doctor, spit-up vs vomiting; en, de, fr, pt-br, tr), linked from the sleep, health and feeding landing pages.
 
+- [x] MEN-1639: 5 guides (breast milk storage, room temperature for sleep, newborn jaundice, umbilical cord care, newborn bathing; en, de, fr, pt-br, tr), linked from the pumping, breastfeeding, sleep and health landing pages.
+
 ## Open
+- [ ] MEN-1639 outcome check by 2027-02-03: GSC clicks for the 25 new URLs.
+- [ ] Clinician look at MEN-1639 FR notes: 2-month cord separation limit; sun-through-window jaundice mention.
 - [ ] MEN-1549: THIN prerendered landing HTML (436 URLs, 95-149 words); add real body copy in the postbuild template.
 - [ ] MEN-1547 outcome check by 2026-12-29: seo-crawl FATAL+REVENUE count (health log) and GSC clicks for retitled pages.
-- [x] MEN-1480: 3 articles (constipation, diaper rash, babies and water; en, de, fr, pt-br, tr). Held: breast-milk-storage, baby-room-temperature-sleep (de source down).
+- [x] MEN-1480: 3 articles (constipation, diaper rash, babies and water; en, de, fr, pt-br, tr). Held two (de source down) published in MEN-1639.
 - [ ] MEN-1480 outcome check by 2027-01-27: GSC clicks for the 15 new URLs.
 - [ ] MEN-1054 outcome check by 2027-01-20: Search Console impressions (or PostHog pageviews) for the 15 new article URLs >= 100.
 - [ ] MEN-1024 outcome check by 2026-12-19: Search Console impressions (or PostHog pageviews) for the 15 new solid-food article URLs >= 100.

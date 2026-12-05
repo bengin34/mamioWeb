@@ -1,4 +1,4 @@
-// Researched article: breast milk storage guidelines, how long at room temperature / in the fridge / in the freezer, containers, labelling and transport, thawing, warming, leftovers and discard rules, when to ask for advice (CDC, NHS, Netzwerk Gesund ins Leben, kindergesundheit-info.de, 1000-premiers-jours.fr, Santé.fr, Ministério da Saúde, HU-UFSC, SBP, T.C. Sağlık Bakanlığı hospitals). Limits differ by country; each language follows its local pages. No medication advice. Sources opened 2026-11-28.
+// Researched article: breast milk storage guidelines, how long at room temperature / in the fridge / in the freezer, containers, labelling and transport, thawing, warming, leftovers and discard rules, when to ask for advice (CDC, NHS, Netzwerk Gesund ins Leben, kindergesundheit-info.de, 1000-premiers-jours.fr, Santé.fr, Ministério da Saúde, HU-UFSC, SBP, T.C. Sağlık Bakanlığı hospitals). Limits differ by country; each language follows its local pages. No medication advice. Sources opened 2026-11-28, German pages 2026-12-05.
 export default {
   relatedPageId: 'pumping',
   slugs: {
@@ -13,8 +13,8 @@ export default {
       metaTitle: `Breast Milk Storage Guidelines: Fridge, Freezer and Room Temp`,
       metaDescription: `Breast milk storage times from the CDC and NHS: room temperature, fridge, freezer, thawing, warming, leftovers, labelling and when to ask for advice.`,
       title: `Breast milk storage: how long it keeps, thawing, warming and when to throw it away`,
-      date: `2026-11-28`,
-      reviewed: `2026-11-28`,
+      date: `2026-12-05`,
+      reviewed: `2026-12-05`,
       intro: `How long expressed milk keeps depends on where you put it and how cold that place really is. The US CDC and the UK NHS do not give identical limits, so this guide shows both. Follow the guidance for the country you live in. If your baby is in hospital, ask the staff there first.`,
       sections: [
         {
@@ -81,22 +81,24 @@ export default {
       metaTitle: `Muttermilch aufbewahren: Kühlschrank, Einfrieren, Auftauen`,
       metaDescription: `Wie lange hält Muttermilch? Zeiten für Raumtemperatur, Kühlschrank und Tiefkühler, dazu Beschriften, Auftauen, Erwärmen, Reste und wer berät.`,
       title: `Muttermilch aufbewahren: Haltbarkeit, Auftauen, Erwärmen und Reste`,
-      date: `2026-11-28`,
-      reviewed: `2026-11-28`,
-      intro: `Wie lange abgepumpte Muttermilch hält, hängt vor allem von der Temperatur ab. Dieser Ratgeber folgt den Angaben des Netzwerks Gesund ins Leben. Andere Länder nennen andere Fristen. Auch Gesund ins Leben weist darauf hin, dass sein Infoblatt „Muttermilch to go“ teils abweichende, ebenfalls als unbedenklich bezeichnete Angaben macht.`,
+      date: `2026-12-05`,
+      reviewed: `2026-12-05`,
+      intro: `Wie lange abgepumpte Muttermilch hält, hängt vor allem von der Temperatur ab. Dieser Ratgeber folgt den Angaben des Netzwerks Gesund ins Leben und von kindergesundheit-info.de. Andere Länder nennen andere Fristen. Auch Gesund ins Leben weist darauf hin, dass sein Infoblatt „Muttermilch to go“ teils abweichende, ebenfalls als unbedenklich bezeichnete Angaben macht.`,
       sections: [
         {
           title: `Wie lange ist Muttermilch haltbar?`,
           body: `Laut Gesund ins Leben muss die Milch nach dem Abpumpen sofort gekühlt werden. Brauchst du sie erst nach drei oder mehr Tagen, solltest du sie einfrieren.`,
           list: [
             `Raumtemperatur (15 bis 25 °C), falls keine Kühlung möglich ist: 6 bis 8 Stunden, dann umgehend verfüttern`,
-                        `Kühlschrank (4 bis 6 °C): bis zu 4 Tage`,
+            `Raumtemperatur von 25 bis 32 °C: höchstens 4 Stunden`,
+            `Kühlschrank (4 bis 6 °C): bis zu 4 Tage`,
             `Tiefkühlgerät oder ****-Fach (-18 °C oder kälter): bis zu 6 Monate, bis 12 Monate gelten als akzeptabel`,
+            `Gefrierfach im Kühlschrank (-15 °C): höchstens 2 Wochen`,
           ],
         },
         {
           title: `Gefäße, Beschriften und Transport`,
-          body: `Gesund ins Leben nennt Glasflaschen und Kunststoffflaschen in Lebensmittelqualität (BPA-frei) als gut geeignet. Muttermilchbeutel sparen Platz im Tiefkühlschrank, können aber nur einmal verwendet werden. Lass beim Einfrieren etwa 2 bis 3 cm Platz, weil sich die Milch ausdehnt. Portionen in Mahlzeitengröße sind praktisch.\n\nBeschrifte die Behälter am besten mit dem Datum. Stell die Milch in den kältesten Bereich des Kühlschranks, am besten an die Rückwand, nicht in die Kühlschranktür: Die Tür ist laut Gesund ins Leben zur Aufbewahrung ungeeignet. Für den Transport nutzt du zum Beispiel eine Kühlbox mit Akkus.`,
+          body: `Gesund ins Leben nennt Glasflaschen und Kunststoffflaschen in Lebensmittelqualität (BPA-frei) als gut geeignet. Muttermilchbeutel sparen Platz im Tiefkühlschrank, können aber nur einmal verwendet werden. Sie sollten stabil und gut verschlossen sein. Laut kindergesundheit-info.de eignen sich Eisbeutel und normale Tiefkühlbeutel nicht, weil sie vorher nicht sterilisiert werden. Auch Marmeladen- oder Babybreigläser solltest du nicht verwenden, weil sie sich nicht ausreichend säubern lassen. Lass beim Einfrieren etwa 2 bis 3 cm Platz, weil sich die Milch ausdehnt. Portionen in Mahlzeitengröße sind praktisch.\n\nSchreib das Datum wischfest auf Flaschen oder Beutel. Stell die Milch in den kältesten Bereich des Kühlschranks, am besten an die Rückwand, nicht in die Kühlschranktür: Die Tür ist laut Gesund ins Leben zur Aufbewahrung ungeeignet. Für den Transport nutzt du zum Beispiel eine Kühltasche, Styroporbox oder Kühlbox mit Kühlelementen: Laut kindergesundheit-info.de kann die Milch so bei 15 °C bis zu 24 Stunden transportiert werden. Kühle sie möglichst vor und öffne die Tasche unterwegs nicht.`,
         },
         {
           title: `Muttermilch auftauen`,
@@ -104,11 +106,11 @@ export default {
         },
         {
           title: `Erwärmen und Reste`,
-          body: `Wenn dein Baby warme Milch mag, erwärme sie schonend auf etwa 37 °C: unter fließendem lauwarmem Wasser, im Wasserbad oder im Flaschenwärmer. Kalte Milch aus dem Kühlschrank zu füttern ist laut Gesund ins Leben unbedenklich.\n\nDie Mikrowelle ist weder zum Auftauen noch zum Erwärmen geeignet. Reste einer Muttermilchmahlzeit solltest du nicht länger als 2 Stunden bei Raumtemperatur aufbewahren.`,
+          body: `Wenn dein Baby warme Milch mag, erwärme sie schonend auf etwa 37 °C: unter fließendem lauwarmem Wasser, im Wasserbad oder im Flaschenwärmer. Kalte Milch aus dem Kühlschrank zu füttern ist laut Gesund ins Leben unbedenklich.\n\nEin leichtes Schwenken der Flasche hilft, aufgerahmtes Fett zu verteilen. Die Mikrowelle ist weder zum Auftauen noch zum Erwärmen geeignet, laut kindergesundheit-info.de, weil sie ungleichmäßig erhitzt. Reste einer Muttermilchmahlzeit solltest du nicht länger als 2 Stunden bei Raumtemperatur aufbewahren.`,
         },
         {
           title: `Wann du dir Rat holen solltest`,
-          body: `Hebammen und Stillberaterinnen können dir laut Gesund ins Leben das Ausstreichen per Hand zeigen. Auf derselben Seite findest du auch Hinweise zum passenden Trichteraufsatz und dazu, wie du die Milchmenge steigern kannst.\n\nZu Frühgeborenen macht die Seite von Gesund ins Leben keine eigenen Angaben. Übertrage die Fristen hier deshalb nicht ohne Rückfrage in der Klinik auf ein Frühchen.`,
+          body: `Hebammen und Stillberaterinnen können dir laut Gesund ins Leben das Ausstreichen per Hand zeigen. Auf derselben Seite findest du auch Hinweise zum passenden Trichteraufsatz und dazu, wie du die Milchmenge steigern kannst. Wenn du oder dein Baby krank seid, kann dir laut kindergesundheit-info.de eine Ärztin oder ein Arzt ein Rezept für eine elektrische Milchpumpe ausstellen. Wende dich damit an deine Krankenkasse, die in diesem Fall die Kosten übernimmt.\n\nZu Frühgeborenen macht die Seite von Gesund ins Leben keine eigenen Angaben. Übertrage die Fristen hier deshalb nicht ohne Rückfrage in der Klinik auf ein Frühchen.`,
         },
       ],
       faq: [
@@ -132,14 +134,16 @@ export default {
       ctaText: `Halte deine Abpumpzeiten in Mamio fest. Die Daten bleiben auf deinem Gerät, ein Konto brauchst du nicht.`,
       sources: [
         { publisher: `Netzwerk Gesund ins Leben`, title: `Muttermilch abpumpen, aufbewahren und füttern: Muttermilchvorrat anlegen - So klappt's`, url: `https://www.gesund-ins-leben.de/fuer-familien/alles-fuer-die-stillzeit/muttermilch-abpumpen/` },
+        { publisher: `BIÖG, kindergesundheit-info.de`, title: `Hygiene rund um die Muttermilch`, url: `https://www.kindergesundheit-info.de/themen/ernaehrung/alltagstipps/stillen/hygiene-bei-muttermilch/` },
+        { publisher: `BIÖG, kindergesundheit-info.de`, title: `Stillen und Beruf`, url: `https://www.kindergesundheit-info.de/themen/ernaehrung/alltagstipps/stillen/berufstaetigkeit/` },
       ],
     },
     fr: {
       metaTitle: `Conservation du lait maternel : frigo, congélateur, durées`,
       metaDescription: `Combien de temps garder le lait maternel : température ambiante, réfrigérateur, congélateur, étiquetage, décongélation, réchauffage et restes.`,
       title: `Conservation du lait maternel : durées, décongélation, réchauffage et restes`,
-      date: `2026-11-28`,
-      reviewed: `2026-11-28`,
+      date: `2026-12-05`,
+      reviewed: `2026-12-05`,
       intro: `Ce guide suit les repères français de 1000-premiers-jours.fr (Santé publique France) et de Santé.fr. Ils sont plus courts que ceux d'autres pays : si vous lisez des durées plus longues en anglais ou en allemand, tenez-vous à celles du pays où vous vivez et demandez en cas de doute.`,
       sections: [
         {
@@ -203,8 +207,8 @@ export default {
       metaTitle: `Como armazenar leite materno: geladeira, freezer e prazos`,
       metaDescription: `Como armazenar leite materno ordenhado: prazos na geladeira e no freezer, frascos, identificação, descongelamento, aquecimento e sobras.`,
       title: `Como armazenar leite materno: prazos, descongelamento, aquecimento e sobras`,
-      date: `2026-11-28`,
-      reviewed: `2026-11-28`,
+      date: `2026-12-05`,
+      reviewed: `2026-12-05`,
       intro: `Este guia segue o Ministério da Saúde, o Hospital Universitário da UFSC e a Sociedade Brasileira de Pediatria (SBP). Os prazos brasileiros são bem mais curtos que os de outros países, então não misture com tabelas estrangeiras.`,
       sections: [
         {
@@ -262,8 +266,8 @@ export default {
       metaTitle: `Anne Sütü Saklama Koşulları: Buzdolabı, Buzluk ve Süreler`,
       metaDescription: `Sağılmış anne sütü oda sıcaklığında, buzdolabında ve derin dondurucuda ne kadar saklanır? Etiketleme, çözdürme, ısıtma ve artan süt.`,
       title: `Anne sütü saklama koşulları: süreler, çözdürme, ısıtma ve artan süt`,
-      date: `2026-11-28`,
-      reviewed: `2026-11-28`,
+      date: `2026-12-05`,
+      reviewed: `2026-12-05`,
       intro: `Bu rehber T.C. Sağlık Bakanlığı'na bağlı hastanelerin sayfalarına dayanıyor. Sayfalar her ayrıntıda aynı değil; farklı oldukları yerleri belirttik. Başka ülkelerin süreleri de farklı olabilir.`,
       sections: [
         {

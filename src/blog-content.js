@@ -9,15 +9,15 @@ export const blogLangs = localeCodes.filter(
 );
 
 export const featureBlogPostIds = {
-  breastfeeding: ['how-long-breastfeeding-session', 'breastfeeding-side-balance', 'newborn-feeds', 'breastfeeding-schedule', 'cluster-feeding'],
+  breastfeeding: ['how-long-breastfeeding-session', 'breastfeeding-side-balance', 'newborn-feeds', 'breastfeeding-schedule', 'cluster-feeding', 'breast-milk-storage'],
   feeding: ['newborn-feeds', 'baby-spit-up-vs-vomiting-reflux', 'when-can-babies-drink-water', 'baby-constipation-signs-when-to-call', 'when-to-start-solids', 'solid-food-amounts-by-age', 'baby-led-weaning-vs-purees', 'bottle-amounts-by-age', 'pumping-schedule', 'how-long-breastfeeding-session', 'bottle-feeding-log', 'pumping-output-log', 'mixed-feeding-routine', 'breastfeeding-side-balance', 'starting-solids-log'],
   bottleFeeding: ['bottle-amounts-by-age', 'bottle-feeding-log', 'newborn-feeds'],
-  pumping: ['pumping-schedule', 'pumping-output-log', 'newborn-feeds'],
+  pumping: ['pumping-schedule', 'pumping-output-log', 'newborn-feeds', 'breast-milk-storage'],
   mixedFeeding: ['mixed-feeding-routine', 'newborn-feeds', 'breastfeeding-side-balance'],
   diaper: ['diaper-color', 'wet-dirty-diapers', 'diaper-rash-care-when-to-call', 'baby-constipation-signs-when-to-call'],
-  sleep: ['how-much-sleep-baby-needs-by-age', 'baby-sleep-first-months', 'wake-windows'],
+  sleep: ['how-much-sleep-baby-needs-by-age', 'baby-sleep-first-months', 'wake-windows', 'baby-room-temperature-sleep'],
   tummyTime: ['tummy-time-progress', 'baby-sleep-first-months'],
-  health: ['baby-fever-when-to-call-doctor', 'health-report-doctor', 'vaccine-medication-reminders', 'growth-doctor-report', 'diaper-color', 'doctor-visit-checklist'],
+  health: ['baby-fever-when-to-call-doctor', 'health-report-doctor', 'vaccine-medication-reminders', 'growth-doctor-report', 'diaper-color', 'doctor-visit-checklist', 'newborn-jaundice-when-to-call', 'umbilical-cord-stump-care', 'how-often-to-bathe-newborn'],
   reminders: ['vaccine-medication-reminders', 'health-report-doctor'],
   reports: ['growth-doctor-report', 'health-report-doctor', 'doctor-visit-checklist'],
   development: ['tummy-time-progress', 'growth-doctor-report', 'doctor-visit-checklist'],

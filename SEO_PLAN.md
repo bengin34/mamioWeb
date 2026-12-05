@@ -178,3 +178,15 @@ References:
   - `when-can-babies-drink-water` (`feeding`): "when can babies drink water"
 - Held back: `breast-milk-storage`, `baby-room-temperature-sleep` (de claims rest on kindergesundheit-info.de, HTTP 502). Draft + review in `docs/article-reviews/unpublished/`; re-check de when the host is up.
 - Outcome: Search Console clicks for the 15 URLs by 2027-01-27.
+
+## MEN-1639 (2026-12-05)
+
+- 5 guides in en, de, fr, pt-br, tr. Reviews: `docs/article-reviews/`.
+  - `breast-milk-storage` (`pumping`, `breastfeeding`): "breast milk storage guidelines" (held from MEN-1480, de now verified)
+  - `baby-room-temperature-sleep` (`sleep`): "baby room temperature for sleep" (held from MEN-1480, de now verified)
+  - `newborn-jaundice-when-to-call` (`health`): "newborn jaundice when to call doctor"
+  - `umbilical-cord-stump-care` (`health`): "umbilical cord stump care"
+  - `how-often-to-bathe-newborn` (`health`): "how often to bathe a newborn"
+- No search-volume data behind the topic picks.
+- Outcome: Search Console clicks for the 25 URLs by 2027-02-03.
+
