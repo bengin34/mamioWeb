@@ -46,6 +46,9 @@ Sources opened: 32 of 32 (2026-11-28: 27; 2026-12-05: the four kindergesundheit-
 | fr | No water <6 months | AAP extreme heat | ok |
 | fr | Heatstroke >39 C, pulse/breathing; refusal to drink/colour/consciousness -> 15; 15 or 112 | ameli canicule et soins urgents | ok |
 | fr | Fever <3 months: consult urgently | ameli fièvre | ok; added sign list (état général, vomissements, respiration difficile, déshydratation) |
+| de | No pillow, Nestchen, fur, soft toys in cot | Kindstod: "ohne Kopfkissen ... Nestchen ... ohne Kuscheltiere"; Schlafumgebung | added after PR review |
+| fr | No pillow, blanket, tour de lit, bulky soft toys; parents' room until 6 months, no bed sharing | ameli coucher-bebe | added after PR review |
+| tr | No pillow, duvet, loose blanket, bumper, plush toys | AAP safe sleep; Sivas Numune: "fazla yorgan, peluş oyuncak ... bulunmamalıdır" | added after PR review |
 | pt-br | Dress by ambient temperature, one extra layer, signs of overheating, layers over blankets, sleep sack, no head cover, hat only outdoors, fan no evidence, room share 6-12 months, firm non-inclined cot, tobacco | SBP Nota de Alerta nº 56 (24 Mar 2023, PDF text extracted) | ok |
 | pt-br | Back only; overdressing | SBP "Bebês devem dormir de barriga para cima" | ok |
 | pt-br | Light clothes, fan/AC, warning signs, health unit | MS "Ondas de calor" (page is for the general population; does not mention babies) | ok, framed as general |

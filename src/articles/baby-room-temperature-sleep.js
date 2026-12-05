@@ -135,6 +135,7 @@ export default {
           list: [
             `Im ersten Lebensjahr zum Schlafen immer auf den Rücken legen, nie auf den Bauch`,
             `Das Babybett steht im ersten Jahr im Elternschlafzimmer; Bett und Matratze sind eben, nicht schräg`,
+            `Kein Kopfkissen, kein Nestchen, keine Felle und keine Kuscheltiere im Babybett`,
             `Schlafsack statt Decke`,
             `Das Kind schläft auf keinen Fall in einem Raum, in dem geraucht wird; vermeide Rauchen in der Schwangerschaft und im ersten Jahr`,
             `Studien deuten darauf hin, dass das Schlafen im Familienbett mit einem erhöhten SIDS-Risiko verbunden ist; die DGKJ rät: Elternschlafzimmer ja, aber im eigenen Bett`,
@@ -237,6 +238,8 @@ export default {
           list: [
             `Couchez votre bébé sur le dos, à plat, la nuit et pour tous les sommeils`,
             `Dès la naissance, couchez-le dans son propre lit`,
+            `Ni oreiller, ni couverture, ni tour de lit, ni peluches volumineuses dans son lit`,
+            `Jusqu'à 6 mois, faites-le dormir dans votre chambre, mais sans partager le lit parental`,
             `Pas de drap ni de couette sur lui : préférez la gigoteuse`,
             `Ne fumez pas et ne laissez personne fumer en présence de l'enfant`,
           ],
@@ -434,6 +437,7 @@ export default {
           list: [
             `Bebek 1 yaşına gelene kadar sırt üstü uyusun`,
             `Yatak sert, düz ve çarşafı gergin olsun; yumuşak ve eğimli olmasın`,
+            `Yatakta yastık, yorgan, gevşek battaniye, kenar koruyucu veya peluş oyuncak olmasın (AAP; Sivas Numune Hastanesi fazla yorgan ve peluş oyuncağa karşı uyarıyor)`,
             `Sigara içen anneyle aynı yatakta uyuyan bebekte ani bebek ölümü riski çok daha yüksek`,
             `AAP ilk 6 ay aynı odada ama ayrı yatakta uyumayı öneriyor ve bebeğin yakınında sigara içilmemesini istiyor`,
           ],
