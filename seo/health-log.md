@@ -13,3 +13,11 @@ GSC: token OK, site list empty (service account not added to the property) → s
 Fixed (verified in built HTML): blog titles >70 chars 52→0 (45 by dropping the brand suffix in `postbuild.mjs`, 7 rewritten); 10 over-long fr/de/el/tr/pt-br descriptions and the short /support/ description.
 Not issues: `/` vs `/en/` same title/description (x-default); `/impressum/` noindex by design; CJK descriptions under 50 chars.
 Left: THIN landing HTML (436, MEN-1549); GSC access for the service account; native review of translations.
+
+## 2026-12-15 (MEN-1724)
+Crawl (1224 URLs, 494 issues): FATAL 0 · REVENUE 434 (THIN 432, dup title 1, dup desc 1) · FLUFF 60 (desc length 59, not-in-sitemap 1). No regressions vs 12-01 (THIN 436→432).
+GSC: OK now (sc-domain:mamio-baby-tracker.com, siteRestrictedUser). 2026-11-15..12-12: 4 clicks, 4389 impressions.
+Page-2 (pos 8-20, ≥20 impr): en `when-to-start-solid-foods` ("when to start solids" pos 9.6, 47 impr) already answers query in title+intro, no edit. cluster-feeding blogs (vi, sv, cs, ro, ja) pos 9-11: localized, no fix this run. de `/still-tracker/` "still tracker" pos 8.7.
+Low CTR: only brand query "mamio" on locale homes (pos 4-6, 0 clicks): brand SERP, not a title problem.
+Fixed: nothing (log only).
+Left: THIN landing HTML (432, MEN-1549); native review of translations; CJK short descriptions (normal); `/` vs `/en/` dup (x-default); `/impressum/` noindex by design.
