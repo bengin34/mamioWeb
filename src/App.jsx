@@ -17,7 +17,9 @@ import {
   Trophy,
 } from 'lucide-react';
 import {
+  APP_STORE_LINK,
   APP_STORE_URL,
+  GOOGLE_PLAY_LINK,
   GOOGLE_PLAY_URL,
   DOMAIN,
   getRouteAlternates,
@@ -266,7 +268,7 @@ function Hero({ content, currentLang }) {
           <div className="mt-9 flex flex-col gap-3 sm:flex-row anim anim-d3">
             <a
               className="button-primary"
-              href={APP_STORE_URL}
+              href={APP_STORE_LINK}
               target="_blank"
               rel="noreferrer"
             >
@@ -275,7 +277,7 @@ function Hero({ content, currentLang }) {
             </a>
             <a
               className="button-secondary"
-              href={GOOGLE_PLAY_URL}
+              href={GOOGLE_PLAY_LINK}
               target="_blank"
               rel="noreferrer"
             >
@@ -597,7 +599,7 @@ function FeaturePage({ homeContent, currentLang, pageId }) {
             <div className="mt-9 flex flex-col gap-3 sm:flex-row anim anim-d4">
               <a
                 className="button-primary"
-                href={APP_STORE_URL}
+                href={APP_STORE_LINK}
                 target="_blank"
                 rel="noreferrer"
               >
@@ -606,7 +608,7 @@ function FeaturePage({ homeContent, currentLang, pageId }) {
               </a>
               <a
                 className="button-secondary"
-                href={GOOGLE_PLAY_URL}
+                href={GOOGLE_PLAY_LINK}
                 target="_blank"
                 rel="noreferrer"
               >
@@ -1019,7 +1021,7 @@ function DownloadBlock({ content }) {
         <div className="mt-10 flex flex-col items-center gap-3 sm:flex-row sm:justify-center anim anim-d3">
           <a
             className="button-download text-base"
-            href={APP_STORE_URL}
+            href={APP_STORE_LINK}
             target="_blank"
             rel="noreferrer"
           >
@@ -1028,7 +1030,7 @@ function DownloadBlock({ content }) {
           </a>
           <a
             className="button-download text-base"
-            href={GOOGLE_PLAY_URL}
+            href={GOOGLE_PLAY_LINK}
             target="_blank"
             rel="noreferrer"
           >
@@ -1084,7 +1086,7 @@ function Footer({ content }) {
             </p>
             <div className="flex flex-col gap-3">
               <a
-                href={APP_STORE_URL}
+                href={APP_STORE_LINK}
                 target="_blank"
                 rel="noreferrer"
                 className="footer-link"
@@ -1092,7 +1094,7 @@ function Footer({ content }) {
                 App Store
               </a>
               <a
-                href={GOOGLE_PLAY_URL}
+                href={GOOGLE_PLAY_LINK}
                 target="_blank"
                 rel="noreferrer"
                 className="footer-link"
