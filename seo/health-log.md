@@ -21,3 +21,11 @@ Page-2 (pos 8-20, ≥20 impr): en `when-to-start-solid-foods` ("when to start so
 Low CTR: only brand query "mamio" on locale homes (pos 4-6, 0 clicks): brand SERP, not a title problem.
 Fixed: nothing (log only).
 Left: THIN landing HTML (432, MEN-1549); native review of translations; CJK short descriptions (normal); `/` vs `/en/` dup (x-default); `/impressum/` noindex by design.
+
+## 2026-12-19 (MEN-4414)
+Crawl (1224 URLs, 494 issues): FATAL 0 · REVENUE 434 (THIN 432, dup title 1, dup desc 1) · FLUFF 60 (desc length 59, not-in-sitemap 1). Identical to 12-15, no regressions.
+GSC: OK. 2026-11-19..12-16: 5 clicks, 4476 impressions.
+Page-2 (pos 8-20, ≥20 impr): same set as 12-15 (en solids pos 8-9.6 already answers query; cluster-feeding blogs vi/cs/ro/ja/uk/sv pos 9-12; de still-tracker 8.7). Localized already, no edit.
+Low CTR: brand query only. Not a title problem.
+Fixed: nothing (log only).
+Left: THIN landing HTML (432, MEN-1549); native review of translations; CJK short descriptions (normal); `/` vs `/en/` dup (x-default); `/impressum/` noindex by design.
