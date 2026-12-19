@@ -7,6 +7,9 @@ import appScreensCopy from './app-screens-copy.js';
 export const DOMAIN = 'https://mamio-baby-tracker.com';
 export const APP_STORE_URL = 'https://apps.apple.com/us/app/mamio-breastfeeding-tracker/id6757083259';
 export const GOOGLE_PLAY_URL = 'https://play.google.com/store/apps/details?id=com.mamio.app';
+// Links people tap carry the campaign (agent-ops bin/mklink mamio web site); schema.org keeps the clean URLs.
+export const APP_STORE_LINK = 'https://apps.apple.com/app/id6757083259?ct=web-site&mt=8';
+export const GOOGLE_PLAY_LINK = `${GOOGLE_PLAY_URL}&referrer=utm_source%3Dweb%26utm_medium%3Dweb%26utm_campaign%3Dweb-site`;
 
 export const screenshotFiles = [
   '01-hero',

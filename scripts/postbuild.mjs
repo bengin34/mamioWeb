@@ -1,7 +1,9 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import {
+  APP_STORE_LINK,
   APP_STORE_URL,
+  GOOGLE_PLAY_LINK,
   GOOGLE_PLAY_URL,
   DOMAIN,
   getRouteAlternates,
@@ -426,8 +428,8 @@ ${jsonLdTags}
   <header class="site-header">
     <a class="site-logo" href="/${lang}/">Mamio</a>
     <div class="store-links">
-      <a class="btn" href="${escapeAttribute(APP_STORE_URL)}" target="_blank" rel="noopener">${escapeHtml(appStoreLabel)}</a>
-      <a class="btn btn-secondary" href="${escapeAttribute(GOOGLE_PLAY_URL)}" target="_blank" rel="noopener">${escapeHtml(googlePlayLabel)}</a>
+      <a class="btn" href="${escapeAttribute(APP_STORE_LINK)}" target="_blank" rel="noopener">${escapeHtml(appStoreLabel)}</a>
+      <a class="btn btn-secondary" href="${escapeAttribute(GOOGLE_PLAY_LINK)}" target="_blank" rel="noopener">${escapeHtml(googlePlayLabel)}</a>
     </div>
   </header>
   <main>
@@ -439,6 +441,7 @@ ${body}
     <a href="/privacy/">Privacy</a> &nbsp;·&nbsp;
     <a href="/support/">Support</a>
   </footer>
+  <script src="/go/store-clicks.js" defer></script>
 </body>
 </html>`;
 }
@@ -704,8 +707,8 @@ ${post.ymyl ? renderSources(locale) : sourcesHtml}
     <div class="cta-block">
       <p>${escapeHtml(locale.ctaText)}</p>
       <div class="cta-actions">
-        <a class="btn" href="${escapeAttribute(APP_STORE_URL)}" target="_blank" rel="noopener">${escapeHtml(appStoreLabel)}</a>
-        <a class="btn btn-secondary" href="${escapeAttribute(GOOGLE_PLAY_URL)}" target="_blank" rel="noopener">${escapeHtml(googlePlayLabel)}</a>
+        <a class="btn" href="${escapeAttribute(APP_STORE_LINK)}" target="_blank" rel="noopener">${escapeHtml(appStoreLabel)}</a>
+        <a class="btn btn-secondary" href="${escapeAttribute(GOOGLE_PLAY_LINK)}" target="_blank" rel="noopener">${escapeHtml(googlePlayLabel)}</a>
       </div>
     </div>`,
   });
