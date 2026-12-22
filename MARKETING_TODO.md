@@ -14,6 +14,7 @@ Skills for every task: see the web rules in the shared AGENTS.md (`ecc:seo` alwa
 - [x] MEN-1639: 5 guides (breast milk storage, room temperature for sleep, newborn jaundice, umbilical cord care, newborn bathing; en, de, fr, pt-br, tr), linked from the pumping, breastfeeding, sleep and health landing pages.
 
 ## Open
+- [ ] MEN-4485 outcome check by 2027-02-06: 5 fixed prompts x3 in ChatGPT, count Mamio mentions (llms.txt + app schema sameAs).
 - [ ] MEN-1639 outcome check by 2027-02-03: GSC clicks for the 25 new URLs.
 - [ ] Clinician look at MEN-1639 FR notes: 2-month cord separation limit; sun-through-window jaundice mention.
 - [ ] MEN-1549: THIN prerendered landing HTML (436 URLs, 95-149 words); add real body copy in the postbuild template.
