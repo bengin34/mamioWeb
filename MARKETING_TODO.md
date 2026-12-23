@@ -13,7 +13,12 @@ Skills for every task: see the web rules in the shared AGENTS.md (`ecc:seo` alwa
 
 - [x] MEN-1639: 5 guides (breast milk storage, room temperature for sleep, newborn jaundice, umbilical cord care, newborn bathing; en, de, fr, pt-br, tr), linked from the pumping, breastfeeding, sleep and health landing pages.
 
+- [x] Home page redesign (28 languages): the app's Left/Right switch as the page, live in the hero; no-JS home now carries lead, features and store links.
+
 ## Open
+- [ ] Landing pages (`FeaturePage`) still use the old look; restyle to match the new home.
+- [ ] Home bundle is ~5 MB JS (all languages and articles in one chunk); split per language.
+- [ ] Home shows English app screens outside en/de/tr; needs `scripts/import-app-screenshots.sh` run.
 - [ ] MEN-4485 outcome check by 2027-02-06: 5 fixed prompts x3 in ChatGPT, count Mamio mentions (llms.txt + app schema sameAs).
 - [ ] MEN-1639 outcome check by 2027-02-03: GSC clicks for the 25 new URLs.
 - [ ] Clinician look at MEN-1639 FR notes: 2-month cord separation limit; sun-through-window jaundice mention.
