@@ -1,0 +1,30 @@
+# Mamio
+
+> Mamio is an offline baby feeding and care tracker for iPhone and Android. It logs breastfeeding, bottles, pumping, diapers, sleep, growth, health records, vaccines, doctor visits and reminders. No account is needed and records are stored on your device.
+
+- For: parents who track their baby's feeds, diapers, sleep and health records
+- Free (shows ads): breastfeeding, bottle, diaper, solids, sleep and pump logs, basic growth and health records, core feeding and pumping reminders, recent history and 7-day summaries
+- Mamio Pro (paid): ad-free, editable saved events, detailed statistics, PDF reports, full history, WHO growth percentile insights and trend analysis
+- App languages: 28
+
+## Get the app
+
+- [App Store](https://apps.apple.com/us/app/mamio-breastfeeding-tracker/id6757083259)
+- [Google Play](https://play.google.com/store/apps/details?id=com.mamio.app)
+
+## Key pages
+
+- [Home](https://mamio-baby-tracker.com/en/)
+- [Breastfeeding tracker](https://mamio-baby-tracker.com/en/breastfeeding-tracker/)
+- [Bottle feeding tracker](https://mamio-baby-tracker.com/en/bottle-feeding-tracker/)
+- [Pumping tracker](https://mamio-baby-tracker.com/en/pumping-tracker/)
+- [Diaper tracker](https://mamio-baby-tracker.com/en/diaper-tracker/)
+- [Baby sleep tracker](https://mamio-baby-tracker.com/en/baby-sleep-tracker/)
+- [Baby health records](https://mamio-baby-tracker.com/en/baby-health-records/)
+- [Parent guides](https://mamio-baby-tracker.com/en/blog/)
+
+## About
+
+- [Support](https://mamio-baby-tracker.com/support/)
+- [Privacy](https://mamio-baby-tracker.com/privacy/)
+- [Terms](https://mamio-baby-tracker.com/terms/)

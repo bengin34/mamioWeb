@@ -11,6 +11,11 @@ export const GOOGLE_PLAY_URL = 'https://play.google.com/store/apps/details?id=co
 export const APP_STORE_LINK = 'https://apps.apple.com/app/id6757083259?pt=128310148&ct=web-site&mt=8';
 export const GOOGLE_PLAY_LINK = `${GOOGLE_PLAY_URL}&referrer=utm_source%3Dweb%26utm_medium%3Dweb%26utm_campaign%3Dweb-site`;
 
+export const SOCIAL_URLS = [
+  'https://www.instagram.com/mamio.official.app/',
+  'https://www.youtube.com/@mamio.official',
+];
+
 export const screenshotFiles = [
   '01-hero',
   '05-device-top',

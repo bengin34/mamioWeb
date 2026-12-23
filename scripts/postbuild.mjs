@@ -5,6 +5,7 @@ import {
   APP_STORE_URL,
   GOOGLE_PLAY_LINK,
   GOOGLE_PLAY_URL,
+  SOCIAL_URLS,
   DOMAIN,
   getRouteAlternates,
   getRouteCanonical,
@@ -75,7 +76,7 @@ function createStructuredData(route, meta, canonical) {
     description: meta.description,
     url: canonical,
     image: `${DOMAIN}/assets/og-mamio.png`,
-    sameAs: [APP_STORE_URL, GOOGLE_PLAY_URL],
+    sameAs: [APP_STORE_URL, GOOGLE_PLAY_URL, ...SOCIAL_URLS],
     installUrl: [APP_STORE_URL, GOOGLE_PLAY_URL],
     offers: {
       '@type': 'Offer',
