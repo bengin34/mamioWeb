@@ -150,6 +150,23 @@ ${items}
         </section>`;
 }
 
+// The home page's own words and store links, for readers without JavaScript.
+function renderFallbackHome(content) {
+  const features = content.features
+    .map((feature) => `
+      <section>
+        <h2>${escapeHtml(feature.title)}</h2>
+        <p>${escapeHtml(feature.body)}</p>
+      </section>`)
+    .join('');
+  return `
+      <p>${escapeHtml(content.hero.lead)}</p>
+      <ul>
+        <li><a href="${escapeAttribute(APP_STORE_LINK)}">App Store</a></li>
+        <li><a href="${escapeAttribute(GOOGLE_PLAY_LINK)}">Google Play</a></li>
+      </ul>${features}`;
+}
+
 function renderFallbackLinks(route) {
   const lang = route.lang ?? 'en';
   const content = locales[lang] ?? locales.en;
@@ -187,7 +204,7 @@ function renderFallbackLinks(route) {
 
   return `
     <nav class="seo-fallback" aria-label="Mamio internal links">
-      <h1>${escapeHtml(title)}</h1>
+      <h1>${escapeHtml(title)}</h1>${route.kind === 'seoPage' ? '' : renderFallbackHome(content)}
 ${renderFallbackSection(labels.homes, homeLinks)}
 ${renderFallbackSection(labels.trackers, trackerLinks)}
 ${renderFallbackSection(labels.guides, guideLinks)}
