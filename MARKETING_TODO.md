@@ -3,6 +3,8 @@
 Skills for every task: see the web rules in the shared AGENTS.md (`ecc:seo` always; `ecc:article-writing` + `ecc:brand-voice` for copy).
 
 ## Done
+- [x] MEN-4525: 4 articles (safe sleep, breastfeeding latch, sun protection, diarrhoea; en, de, fr, pt-br, tr).
+- [ ] MEN-4525 outcome check by 2027-02-22: GSC clicks for the 20 new URLs.
 - [x] MEN-256: 3 potty-training articles (en, de, fr, pt-br, tr), linked from the potty landing page.
 
 - [x] MEN-993: 3 feeding long-tail articles (bottle amounts by age, pumping schedule, how long a breastfeed lasts; en, de, fr, pt-br, tr), linked from the bottle-feeding, pumping and breastfeeding landing pages.
