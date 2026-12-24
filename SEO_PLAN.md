@@ -190,3 +190,14 @@ References:
 - No search-volume data behind the topic picks.
 - Outcome: Search Console clicks for the 25 URLs by 2027-02-03.
 
+
+## MEN-4525 (2026-12-24)
+
+- 4 guides in en, de, fr, pt-br, tr. Sources per language in each article file, opened 2026-12-24.
+  - `safe-sleep-for-babies` (`sleep`): "safe sleep for babies"
+  - `breastfeeding-latch-and-positions` (`breastfeeding`, `feeding`): "breastfeeding positions and latch"
+  - `baby-sun-protection` (`health`): "can babies wear sunscreen"
+  - `baby-diarrhea-dehydration-when-to-call` (`diaper`, `health`): "baby diarrhea when to call doctor"
+- Sunscreen, sun-age limit, room temperature and diarrhoea thresholds differ by country; each language follows its local source.
+- No search-volume data behind the topic picks. No clinician or native-speaker review.
+- Outcome: Search Console clicks for the 20 URLs by 2027-02-22.
