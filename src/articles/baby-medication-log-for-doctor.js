@@ -27,8 +27,8 @@ export default {
           "body": "Bring the prescription and packaging. Add any vitamins, creams or non-prescription products, plus when a new symptom appeared. Ask the clinician or pharmacist to reconcile your list with the treatment plan."
         },
         {
-          "title": "Share only the relevant dates",
-          "body": "A short dated history is easier to discuss than a long feed of unrelated events. Mamio Pro can export a health PDF for a selected date range; check it against the official prescription before sharing."
+          "title": "Check what you share",
+          "body": "A short dated history is easier to discuss than a long feed of unrelated events. The Mamio Pro doctor summary PDF attaches all your saved health records, not only recent ones; review the whole file before sharing and check it against the official prescription."
         }
       ],
       "faq": [
@@ -45,7 +45,7 @@ export default {
           "answer": "Record the time and symptom, then contact a clinician or pharmacist promptly; seek urgent care for a severe reaction."
         }
       ],
-      "ctaText": "Mamio keeps medicine and symptom notes beside the care timeline. Pro adds date-range PDF reports. Use the record to explain events, never to decide a dose.",
+      "ctaText": "Mamio keeps medicine and symptom notes beside the care timeline. Pro adds a doctor summary PDF that includes your full health record history. Use the record to explain events, never to decide a dose.",
       "sources": [
         {
           "publisher": "NHS",
@@ -81,8 +81,8 @@ export default {
           "body": "Nimm Verordnung, Packung und Impfpass zum Termin mit. Erwähne auch Vitamine, Salben und frei gekaufte Mittel. Frage nach, wenn Anweisung und eigener Verlauf auseinandergehen."
         },
         {
-          "title": "Den Verlauf zeigen",
-          "body": "Eine kurze, datierte Übersicht hilft im Gespräch. Mamio Pro kann einen Gesundheitsbericht als PDF für einen gewählten Zeitraum exportieren. Gleiche die Notizen vor dem Teilen mit der Verordnung ab."
+          "title": "Prüfen, was du teilst",
+          "body": "Eine kurze, datierte Übersicht hilft im Gespräch. Die PDF-Arztübersicht in Mamio Pro hängt alle gespeicherten Gesundheitseinträge an, nicht nur die neuesten. Prüfe vor dem Teilen die ganze Datei und gleiche sie mit der Verordnung ab."
         }
       ],
       "faq": [
@@ -99,7 +99,7 @@ export default {
           "answer": "Zeitpunkt und Beschwerden notieren und ärztlichen oder pharmazeutischen Rat einholen; bei schweren Zeichen sofort Hilfe suchen."
         }
       ],
-      "ctaText": "Mamio ordnet Medikamenten- und Symptomnotizen in der Zeitleiste. Pro bietet PDF-Berichte für gewählte Zeiträume.",
+      "ctaText": "Mamio ordnet Medikamenten- und Symptomnotizen in der Zeitleiste. Pro bietet eine PDF-Arztübersicht mit dem gesamten Verlauf deiner Gesundheitseinträge.",
       "sources": [
         {
           "publisher": "BIÖG",
@@ -135,8 +135,8 @@ export default {
           "body": "Apportez ordonnance, emballages et carnet de santé. Mentionnez aussi vitamines, crèmes et produits sans ordonnance. Demandez au médecin ou pharmacien de vérifier la liste."
         },
         {
-          "title": "Partager une période précise",
-          "body": "Un relevé daté aide à poser une question concrète. Mamio Pro permet un rapport de santé PDF sur une période choisie; comparez-le à l’ordonnance avant de le partager."
+          "title": "Vérifier ce que vous partagez",
+          "body": "Un relevé daté aide à poser une question concrète. Le PDF de synthèse médicale de Mamio Pro joint toutes les données de santé enregistrées, pas seulement les récentes; relisez tout le fichier avant de le partager et comparez-le à l’ordonnance."
         }
       ],
       "faq": [
@@ -153,7 +153,7 @@ export default {
           "answer": "Notez l’heure et le signe, puis contactez un professionnel; une réaction grave nécessite une aide urgente."
         }
       ],
-      "ctaText": "Mamio réunit médicaments et symptômes dans la chronologie. La version Pro exporte des rapports PDF par période.",
+      "ctaText": "Mamio réunit médicaments et symptômes dans la chronologie. La version Pro exporte une synthèse médicale PDF avec tout l’historique de santé.",
       "sources": [
         {
           "publisher": "Assurance Maladie",
@@ -189,8 +189,8 @@ export default {
           "body": "Mostre receita, embalagens e Caderneta da Criança. Inclua vitaminas, pomadas e produtos sem receita. Peça ao profissional para conferir a lista."
         },
         {
-          "title": "Compartilhe o período certo",
-          "body": "Uma sequência curta com datas facilita a conversa. O Mamio Pro exporta relatório de saúde em PDF para o intervalo escolhido; confira os dados com a receita antes de enviar."
+          "title": "Confira o que vai compartilhar",
+          "body": "Uma sequência curta com datas facilita a conversa. O PDF de resumo médico do Mamio Pro anexa todos os registros de saúde salvos, não só os recentes; revise o arquivo inteiro antes de enviar e confira os dados com a receita."
         }
       ],
       "faq": [
@@ -207,7 +207,7 @@ export default {
           "answer": "Anote horário e sintomas e procure orientação profissional; sinais graves exigem atendimento urgente."
         }
       ],
-      "ctaText": "O Mamio reúne medicamentos e sintomas na linha do tempo. O Pro oferece relatórios PDF por período.",
+      "ctaText": "O Mamio reúne medicamentos e sintomas na linha do tempo. O Pro oferece um resumo médico em PDF com todo o histórico de saúde.",
       "sources": [
         {
           "publisher": "Ministério da Saúde",
@@ -243,8 +243,8 @@ export default {
           "body": "Reçeteyi, kutuyu ve aşı kartını götür. Vitamin, krem ve reçetesiz ürünleri de söyle. Kayıt ile hekim talimatı uyuşmuyorsa hekim veya eczacıya sor."
         },
         {
-          "title": "İlgili dönemi paylaş",
-          "body": "Tarihli kısa bir özet görüşmeyi kolaylaştırır. Mamio Pro seçilen tarih aralığı için sağlık PDF raporu sunar; paylaşmadan önce kayıtları reçeteyle karşılaştır."
+          "title": "Paylaşacağın dosyayı kontrol et",
+          "body": "Tarihli kısa bir özet görüşmeyi kolaylaştırır. Mamio Pro doktor özeti PDF’i yalnızca son kayıtları değil, kayıtlı tüm sağlık verilerini ekler; paylaşmadan önce dosyanın tamamını gözden geçir ve reçeteyle karşılaştır."
         }
       ],
       "faq": [
@@ -261,7 +261,7 @@ export default {
           "answer": "Zamanı ve belirtiyi kaydet, sağlık uzmanına başvur; ağır belirtilerde acil yardım al."
         }
       ],
-      "ctaText": "Mamio ilaç ve belirti notlarını bakım zaman çizelgesinde tutar. Pro seçilen dönem için PDF rapor sağlar.",
+      "ctaText": "Mamio ilaç ve belirti notlarını bakım zaman çizelgesinde tutar. Pro, tüm sağlık kaydı geçmişini içeren doktor özeti PDF’i sunar.",
       "sources": [
         {
           "publisher": "T.C. Sağlık Bakanlığı, Sinop İl Sağlık Müdürlüğü",
