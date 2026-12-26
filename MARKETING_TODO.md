@@ -3,6 +3,8 @@
 Skills for every task: see the web rules in the shared AGENTS.md (`ecc:seo` always; `ecc:article-writing` + `ecc:brand-voice` for copy).
 
 ## Done
+- [x] MEN-4562: 5 recordkeeping guides (medication, vaccines, growth, food reactions, newborn screening; en, de, fr, pt-br, tr).
+- [ ] MEN-4562 outcome check by 2027-02-24: GSC clicks for the 25 new URLs.
 - [x] MEN-4525: 4 articles (safe sleep, breastfeeding latch, sun protection, diarrhoea; en, de, fr, pt-br, tr).
 - [ ] MEN-4525 outcome check by 2027-02-22: GSC clicks for the 20 new URLs.
 - [x] MEN-256: 3 potty-training articles (en, de, fr, pt-br, tr), linked from the potty landing page.
@@ -36,6 +38,6 @@ Skills for every task: see the web rules in the shared AGENTS.md (`ecc:seo` alwa
 - [ ] Native-speaker review of machine-written landing page translations (es, fr, pt-br, ja, ko, ar first).
 - [ ] Translate verified articles to the other 23 languages (extend `articleLangs`/`sourceLabels`; needs local official sources).
 - [ ] Add the teething articles to `featureBlogPostIds.teething` (pre-existing gap).
-- [ ] Long-tail guides: medication log exports.
+- [x] Long-tail guide: medication log exports (MEN-4562; Mamio Pro PDF report, official prescription remains primary).
 
 See `SEO_PLAN.md` for the audit and history.

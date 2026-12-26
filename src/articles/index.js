@@ -32,6 +32,11 @@ import safeSleepForBabies from './safe-sleep-for-babies.js';
 import breastfeedingLatchAndPositions from './breastfeeding-latch-and-positions.js';
 import babySunProtection from './baby-sun-protection.js';
 import babyDiarrheaDehydrationWhenToCall from './baby-diarrhea-dehydration-when-to-call.js';
+import babyMedicationLogForDoctor from './baby-medication-log-for-doctor.js';
+import babyVaccineRecordChecklist from './baby-vaccine-record-checklist.js';
+import babyGrowthMeasurementRecord from './baby-growth-measurement-record.js';
+import babyFoodReactionDiary from './baby-food-reaction-diary.js';
+import newbornScreeningResultsChecklist from './newborn-screening-results-checklist.js';
 
 // Researched long-form guides. Each article lives in its own file and carries
 // every language it is published in (en, de, fr, pt-br, tr) plus its sources.
@@ -41,6 +46,7 @@ import babyDiarrheaDehydrationWhenToCall from './baby-diarrhea-dehydration-when-
 // Article shape (see scripts/validate-locales.mjs for the checks):
 // {
 //   relatedPageId,                     // seoFeaturePages id for the tracker CTA
+//   relatedPostIds?,                   // existing guides to show before automatic suggestions
 //   slugs: { en, de, fr, 'pt-br', tr },
 //   locales: {
 //     <lang>: {
@@ -98,4 +104,9 @@ export const articles = {
   'breastfeeding-latch-and-positions': breastfeedingLatchAndPositions,
   'baby-sun-protection': babySunProtection,
   'baby-diarrhea-dehydration-when-to-call': babyDiarrheaDehydrationWhenToCall,
+  'baby-medication-log-for-doctor': babyMedicationLogForDoctor,
+  'baby-vaccine-record-checklist': babyVaccineRecordChecklist,
+  'baby-growth-measurement-record': babyGrowthMeasurementRecord,
+  'baby-food-reaction-diary': babyFoodReactionDiary,
+  'newborn-screening-results-checklist': newbornScreeningResultsChecklist,
 };

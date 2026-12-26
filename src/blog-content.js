@@ -10,18 +10,18 @@ export const blogLangs = localeCodes.filter(
 
 export const featureBlogPostIds = {
   breastfeeding: ['breastfeeding-latch-and-positions', 'how-long-breastfeeding-session', 'breastfeeding-side-balance', 'newborn-feeds', 'breastfeeding-schedule', 'cluster-feeding', 'breast-milk-storage'],
-  feeding: ['newborn-feeds', 'breastfeeding-latch-and-positions', 'baby-spit-up-vs-vomiting-reflux', 'when-can-babies-drink-water', 'baby-constipation-signs-when-to-call', 'when-to-start-solids', 'solid-food-amounts-by-age', 'baby-led-weaning-vs-purees', 'bottle-amounts-by-age', 'pumping-schedule', 'how-long-breastfeeding-session', 'bottle-feeding-log', 'pumping-output-log', 'mixed-feeding-routine', 'breastfeeding-side-balance', 'starting-solids-log'],
+  feeding: ['baby-food-reaction-diary', 'newborn-feeds', 'breastfeeding-latch-and-positions', 'baby-spit-up-vs-vomiting-reflux', 'when-can-babies-drink-water', 'baby-constipation-signs-when-to-call', 'when-to-start-solids', 'solid-food-amounts-by-age', 'baby-led-weaning-vs-purees', 'bottle-amounts-by-age', 'pumping-schedule', 'how-long-breastfeeding-session', 'bottle-feeding-log', 'pumping-output-log', 'mixed-feeding-routine', 'breastfeeding-side-balance', 'starting-solids-log'],
   bottleFeeding: ['bottle-amounts-by-age', 'bottle-feeding-log', 'newborn-feeds'],
   pumping: ['pumping-schedule', 'pumping-output-log', 'newborn-feeds', 'breast-milk-storage'],
   mixedFeeding: ['mixed-feeding-routine', 'newborn-feeds', 'breastfeeding-side-balance'],
   diaper: ['baby-diarrhea-dehydration-when-to-call', 'diaper-color', 'wet-dirty-diapers', 'diaper-rash-care-when-to-call', 'baby-constipation-signs-when-to-call'],
   sleep: ['safe-sleep-for-babies', 'how-much-sleep-baby-needs-by-age', 'baby-sleep-first-months', 'wake-windows', 'baby-room-temperature-sleep'],
   tummyTime: ['tummy-time-progress', 'baby-sleep-first-months'],
-  health: ['baby-fever-when-to-call-doctor', 'baby-diarrhea-dehydration-when-to-call', 'baby-sun-protection', 'health-report-doctor', 'vaccine-medication-reminders', 'growth-doctor-report', 'diaper-color', 'doctor-visit-checklist', 'newborn-jaundice-when-to-call', 'umbilical-cord-stump-care', 'how-often-to-bathe-newborn'],
-  reminders: ['vaccine-medication-reminders', 'health-report-doctor'],
-  reports: ['growth-doctor-report', 'health-report-doctor', 'doctor-visit-checklist'],
+  health: ['baby-medication-log-for-doctor', 'baby-vaccine-record-checklist', 'newborn-screening-results-checklist', 'baby-growth-measurement-record', 'baby-fever-when-to-call-doctor', 'baby-diarrhea-dehydration-when-to-call', 'baby-sun-protection', 'health-report-doctor', 'vaccine-medication-reminders', 'growth-doctor-report', 'diaper-color', 'doctor-visit-checklist', 'newborn-jaundice-when-to-call', 'umbilical-cord-stump-care', 'how-often-to-bathe-newborn'],
+  reminders: ['baby-vaccine-record-checklist', 'baby-medication-log-for-doctor', 'vaccine-medication-reminders', 'health-report-doctor'],
+  reports: ['baby-medication-log-for-doctor', 'baby-growth-measurement-record', 'growth-doctor-report', 'health-report-doctor', 'doctor-visit-checklist'],
   development: ['tummy-time-progress', 'growth-doctor-report', 'doctor-visit-checklist'],
-  growthPercentiles: ['growth-doctor-report', 'doctor-visit-checklist', 'health-report-doctor'],
+  growthPercentiles: ['baby-growth-measurement-record', 'growth-doctor-report', 'doctor-visit-checklist', 'health-report-doctor'],
   teething: ['doctor-visit-checklist', 'health-report-doctor'],
   potty: ['potty-training-readiness', 'how-to-potty-train-toddler', 'night-time-potty-training', 'wet-dirty-diapers', 'diaper-color'],
   babyExercises: ['tummy-time-progress', 'baby-sleep-first-months'],
@@ -1582,12 +1582,14 @@ export function getBlogIndexAlternates() {
   ];
 }
 
-// Same-cluster siblings first (shared tracker page), then newest, never the post itself.
+// Curated guides first when supplied, then same-cluster siblings and newest posts.
 // With `lang`, only posts published in that language are considered.
 export function getRelatedPostIds(postId, limit = 3, lang = null) {
+  const preferred = (blogPosts[postId]?.relatedPostIds ?? [])
+    .filter((id) => id !== postId && blogPosts[id] && (!lang || getBlogPostLangs(id).includes(lang)));
   const related = blogPosts[postId]?.relatedPageId;
   const scored = blogPostIdsByDate
-    .filter((id) => id !== postId)
+    .filter((id) => id !== postId && !preferred.includes(id))
     .filter((id) => !lang || getBlogPostLangs(id).includes(lang))
     .map((id) => {
       const clusterHit = Object.values(featureBlogPostIds).some(
@@ -1597,7 +1599,7 @@ export function getRelatedPostIds(postId, limit = 3, lang = null) {
       return { id, score: (sameTracker ? 2 : 0) + (clusterHit ? 1 : 0) };
     })
     .sort((a, b) => b.score - a.score);
-  return scored.slice(0, limit).map((item) => item.id);
+  return [...preferred, ...scored.map((item) => item.id)].slice(0, limit);
 }
 
 export function getBlogPostPath(postId, lang) {

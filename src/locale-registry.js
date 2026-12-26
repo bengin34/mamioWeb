@@ -6,7 +6,7 @@
 export const localeRegistry = [
   { code: 'en', label: 'English', shortLabel: 'EN', hreflang: 'en', ogLocale: 'en_US', assetLocale: 'en-US', dir: 'ltr', inline: true },
   { code: 'de', label: 'Deutsch', shortLabel: 'DE', hreflang: 'de', ogLocale: 'de_DE', assetLocale: 'de-DE', dir: 'ltr', inline: true },
-  { code: 'tr', label: 'Türkçe', shortLabel: 'TR', hreflang: 'tr', ogLocale: 'tr_TR', assetLocale: 'tr', dir: 'ltr', inline: true },
+  { code: 'tr', label: 'Türkçe', shortLabel: 'TR', hreflang: 'tr-TR', ogLocale: 'tr_TR', assetLocale: 'tr', dir: 'ltr', inline: true },
   { code: 'es', label: 'Español', shortLabel: 'ES', hreflang: 'es', ogLocale: 'es_ES', dir: 'ltr' },
   { code: 'fr', label: 'Français', shortLabel: 'FR', hreflang: 'fr', ogLocale: 'fr_FR', dir: 'ltr' },
   { code: 'it', label: 'Italiano', shortLabel: 'IT', hreflang: 'it', ogLocale: 'it_IT', dir: 'ltr' },
