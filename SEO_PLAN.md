@@ -201,3 +201,14 @@ References:
 - Sunscreen, sun-age limit, room temperature and diarrhoea thresholds differ by country; each language follows its local source.
 - No search-volume data behind the topic picks. No clinician or native-speaker review.
 - Outcome: Search Console clicks for the 20 URLs by 2027-02-22.
+
+## MEN-4562 (2026-12-26)
+
+- 5 guides in en, de, fr, pt-br, tr. Each locale cites three opened public health sources; records complement official documents. No treatment or vaccine schedule inferred from an app.
+  - `baby-medication-log-for-doctor` (`health`, `reminders`, `reports`): "baby medication log for doctor"; Mamio Pro health PDF export.
+  - `baby-vaccine-record-checklist` (`reminders`, `health`): "baby vaccine record checklist"; official vaccine card remains proof.
+  - `baby-growth-measurement-record` (`growthPercentiles`, `health`, `reports`): "baby growth measurement record"; clinician interprets curves.
+  - `baby-food-reaction-diary` (`feeding`): "baby food reaction diary"; notes support clinical assessment.
+  - `newborn-screening-results-checklist` (`health`): "newborn screening results checklist"; official result and follow-up remain with care team.
+- Topic selection: five distinct recordkeeping intents; existing guides cover clinical signs, feeding amounts and broad visit preparation.
+- Outcome: GSC clicks for the 25 new URLs by 2027-02-24.
