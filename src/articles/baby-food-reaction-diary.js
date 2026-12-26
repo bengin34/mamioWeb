@@ -215,9 +215,9 @@ export default {
           "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-da-crianca/publicacoes/saude-da-crianca-aleitamento-materno-e-alimentacao-complementar"
         },
         {
-          "publisher": "Secretaria de Saúde de Mato Grosso",
-          "title": "Alergia alimentar",
-          "url": "https://www.saude.mt.gov.br/storage/files/PgHfH8XbKcGnOMBn0O6aziYrTmwwC4CP0CG4gflX.pdf"
+          "publisher": "Biblioteca Virtual em Saúde / Ministério da Saúde",
+          "title": "Semana Nacional de Conscientização sobre Alergia Alimentar",
+          "url": "https://bvsms.saude.gov.br/semana-nacional-de-conscientizacao-sobre-alergia-alimentar-19-a-25-de-maio/"
         },
         {
           "publisher": "Ministério da Saúde",
