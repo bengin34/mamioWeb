@@ -70,17 +70,21 @@
       </div>
 
       <h1>Privacy Policy</h1>
-      <p class="updated">Last updated: December 19, 2026</p>
+      <p class="updated">Last updated: December 27, 2026</p>
 
       <p>
         Mamio is designed to keep your baby care data on your device. The app has no user accounts,
-        no login system, and no Mamio server that stores your records. The free version shows ads
+        no login system, and no Mamio server that can read your records. The free version shows ads
         from Google AdMob, and in-app purchases are handled by Apple / Google Play with RevenueCat.
         This policy explains exactly what data those services may receive.
       </p>
 
       <h2>Your baby care data stays on your device</h2>
-      <p>Everything you enter in Mamio is stored locally on your device only and is never uploaded to us:</p>
+      <p>
+        Everything you enter in Mamio is stored locally on your device and is not uploaded to us. The one
+        exception is the partner link, which you turn on yourself and which only uploads an encrypted
+        summary that we cannot read (see "Sharing with a partner" below):
+      </p>
       <ul>
         <li>Feeding, bottle, pumping, solids, diaper, sleep, and tummy time records, including notes.</li>
         <li>Growth, health, vaccine, milestone, and doctor records, plus photos and videos you attach.</li>
@@ -131,7 +135,8 @@
       <p>
         Mamio includes the Google Firebase SDK. Firebase Analytics data collection is turned off in the
         app: Mamio does not log analytics events, and no analytics data, advertising ID, or vendor ID is
-        sent to Firebase. Mamio does not use Firebase to store or sync your baby care data. Google's
+        sent to Firebase. If you use the partner link, its encrypted summary is stored in Google Cloud
+        Firestore; otherwise Mamio does not use Firebase to store or sync your baby care data. Google's
         privacy information for Firebase is available at
         <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.
       </p>
@@ -163,14 +168,22 @@
         you choose (for example, Files, email, or AirDrop). We do not receive a copy.
       </p>
 
-      <h2>Sharing today's summary with a partner</h2>
+      <h2>Sharing with a partner</h2>
       <p>
-        If you use "Share with partner", the app puts a short summary of the day (for example the last feed,
-        planned medicines and your note) inside a link that you send yourself, through the messaging app you
-        choose. The summary sits in the part of the link after the "#", which browsers do not send to our
-        server, and the page at mamio-baby-tracker.com/today reads it only in the recipient's browser. We do
-        not receive, store or log it. Anyone who has the link can read that summary, so only send it to people
-        you trust.
+        "Share with partner" creates a link that you send yourself, through the app you choose. Whoever opens
+        it sees a short summary of the day: feeds, sleep, diapers, planned medicines, upcoming appointments
+        and your note. While the link is active, the summary is updated when you log something.
+      </p>
+      <p>
+        The summary is encrypted on your phone before it is uploaded and is stored in Google Cloud Firestore
+        in Frankfurt, Germany. The key is only on your phone and in the part of the link after the "#", which
+        browsers do not send to any server, so neither we nor Google can read the summary. As with any web
+        request, Google receives the IP address of the phone and of the browser that opens the link.
+      </p>
+      <p>
+        Anyone who has the link can read the summary, so only send it to people you trust. "Stop sharing" in
+        the app erases the stored summary and ends the link. If you delete the app without stopping first, the
+        last encrypted summary stays stored, readable only with the link.
       </p>
 
       <h2>Data retention and deletion</h2>
