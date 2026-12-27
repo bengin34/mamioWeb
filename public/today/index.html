@@ -7,6 +7,8 @@
     <!-- Personal summaries: never indexed, never sent anywhere. -->
     <meta name="robots" content="noindex, nofollow" />
     <meta name="referrer" content="no-referrer" />
+    <meta property="og:title" content="Mamio" />
+    <meta property="og:image" content="https://mamio-baby-tracker.com/assets/icon-192.png" />
     <link rel="icon" type="image/png" href="/assets/icon-192.png" />
     <style>
       *, *::before, *::after { box-sizing: border-box; }
@@ -36,8 +38,8 @@
       .shared { color: var(--muted); font-size: 0.875rem; margin: 0.75rem 0 0; }
       .banner { margin: 1rem 0 0; padding: 0.75rem 1rem; border-radius: 12px; background: var(--warn-bg); color: var(--warn); font-weight: 700; font-size: 0.9rem; }
       .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(72px, 1fr)); gap: 0.5rem; margin: 1.25rem 0 0; }
-      .stat { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 0.75rem; text-align: center; }
-      .stat b { display: block; font-size: 1.25rem; font-weight: 800; }
+      .stat { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 0.75rem 0.4rem; text-align: center; }
+      .stat b { display: block; font-size: 1.15rem; font-weight: 800; }
       .stat span { color: var(--muted); font-size: 0.8rem; }
       h2 { font-size: 0.72rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); margin: 1.75rem 0 0.5rem; }
       .card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 0.25rem 1rem; }
@@ -62,18 +64,46 @@
       <footer id="footer"></footer>
     </main>
     <script>
-      // Renders a partner summary made by the Mamio app (src/utils/partner-snapshot.ts).
-      // The data lives in the URL fragment, which browsers never send to this server; nothing here
-      // stores or transmits it. Every value is written with textContent — the link is untrusted.
+      // Shows the live partner summary shared from the Mamio app (src/utils/partner-link.ts there).
+      // The link is /today/#<id>.<key>: the encrypted summary is read from Firestore by id and
+      // decrypted here. Browsers never send the fragment, so the key reaches no server.
+      // Every value is written with textContent — the content is untrusted.
       (function () {
         var APP_STORE = "https://apps.apple.com/app/id6757083259?pt=128310148&ct=web-today&mt=8";
         var PLAY = "https://play.google.com/store/apps/details?id=com.mamio.app&referrer=utm_source%3Dweb%26utm_medium%3Dweb%26utm_campaign%3Dweb-today";
         var OLD_MS = 12 * 60 * 60 * 1000;
-        // Only shown when there is no readable snapshot, so the app's labels are unavailable.
-        var BROKEN = {
-          en: ["This link is incomplete", "Ask for a new summary from the Mamio app.", "Get Mamio"],
-          tr: ["Bu link eksik", "Mamio uygulamasından yeni bir özet iste.", "Mamio'yu indir"],
-          de: ["Dieser Link ist unvollständig", "Bitte lass dir eine neue Zusammenfassung aus der Mamio-App schicken.", "Mamio holen"]
+        var DOCS = "https://firestore.googleapis.com/v1/projects/mamio-3caf4/databases/(default)/documents/partner/";
+        var REFRESH_MS = 60 * 1000;
+        // Only shown when there is no readable summary, so the app's own labels are unavailable.
+        var MESSAGES = {
+          "ar": { ended: ["هذا الرابط لم يعد يعمل", "اطلبوا رابطًا جديدًا من تطبيق Mamio.", "تنزيل Mamio"], offline: ["تعذّر تحميل الملخص", "تحققوا من اتصالكم بالإنترنت وافتحوا الرابط مرة أخرى.", "تنزيل Mamio"] },
+          "bn": { ended: ["এই লিংকটি আর কাজ করছে না", "Mamio অ্যাপ থেকে পাঠানো একটি নতুন লিংক চেয়ে নিন।", "Mamio ডাউনলোড করুন"], offline: ["সারাংশ লোড করা যায়নি", "ইন্টারনেট সংযোগ দেখে লিংকটি আবার খুলুন।", "Mamio ডাউনলোড করুন"] },
+          "cs": { ended: ["Tento odkaz už nefunguje", "Požádejte o nový odkaz z aplikace Mamio.", "Stáhnout Mamio"], offline: ["Souhrn se nepodařilo načíst", "Zkontrolujte připojení k internetu a otevřete odkaz znovu.", "Stáhnout Mamio"] },
+          "de": { ended: ["Dieser Link funktioniert nicht mehr", "Bitte lass dir einen neuen aus der Mamio-App schicken.", "Mamio holen"], offline: ["Die Übersicht konnte nicht geladen werden", "Prüfe deine Internetverbindung und öffne den Link noch einmal.", "Mamio holen"] },
+          "el": { ended: ["Αυτός ο σύνδεσμος δεν λειτουργεί πια", "Ζήτα νέο σύνδεσμο από την εφαρμογή Mamio.", "Κατέβασε το Mamio"], offline: ["Δεν ήταν δυνατή η φόρτωση της σύνοψης", "Έλεγξε τη σύνδεσή σου στο διαδίκτυο και άνοιξε ξανά τον σύνδεσμο.", "Κατέβασε το Mamio"] },
+          "en": { ended: ["This link no longer works", "Ask for a new one from the Mamio app.", "Get Mamio"], offline: ["Could not load the summary", "Check your internet connection and open the link again.", "Get Mamio"] },
+          "es": { ended: ["Este enlace ya no funciona", "Pide uno nuevo desde la app Mamio.", "Descargar Mamio"], offline: ["No se pudo cargar el resumen", "Comprueba tu conexión a internet y vuelve a abrir el enlace.", "Descargar Mamio"] },
+          "fr": { ended: ["Ce lien ne fonctionne plus", "Demandez-en un nouveau depuis l'appli Mamio.", "Obtenir Mamio"], offline: ["Impossible de charger le résumé", "Vérifiez votre connexion internet et rouvrez le lien.", "Obtenir Mamio"] },
+          "he": { ended: ["הקישור הזה כבר לא עובד", "בקשו קישור חדש מאפליקציית Mamio.", "להורדת Mamio"], offline: ["לא ניתן לטעון את הסיכום", "בדקו את החיבור לאינטרנט ופתחו את הקישור שוב.", "להורדת Mamio"] },
+          "hi": { ended: ["यह लिंक अब काम नहीं करता", "Mamio ऐप से भेजा गया नया लिंक माँगें।", "Mamio पाएँ"], offline: ["सारांश लोड नहीं हो सका", "अपना इंटरनेट कनेक्शन जाँचें और लिंक फिर से खोलें।", "Mamio पाएँ"] },
+          "id": { ended: ["Tautan ini tidak berfungsi lagi", "Minta tautan baru dari aplikasi Mamio.", "Dapatkan Mamio"], offline: ["Ringkasan gagal dimuat", "Periksa koneksi internet Anda lalu buka lagi tautannya.", "Dapatkan Mamio"] },
+          "it": { ended: ["Questo link non funziona più", "Chiedine uno nuovo dall'app Mamio.", "Scarica Mamio"], offline: ["Impossibile caricare il riepilogo", "Controlla la connessione a internet e riapri il link.", "Scarica Mamio"] },
+          "ja": { ended: ["このリンクは使えなくなりました", "Mamioアプリから新しいリンクを送ってもらってください。", "Mamioを入手"], offline: ["まとめを読み込めませんでした", "インターネット接続を確認して、リンクをもう一度開いてください。", "Mamioを入手"] },
+          "ko": { ended: ["이 링크는 더 이상 작동하지 않아요", "Mamio 앱에서 새 링크를 보내 달라고 하세요.", "Mamio 받기"], offline: ["요약을 불러오지 못했어요", "인터넷 연결을 확인하고 링크를 다시 열어 주세요.", "Mamio 받기"] },
+          "nl": { ended: ["Deze link werkt niet meer", "Vraag om een nieuwe link uit de Mamio-app.", "Download Mamio"], offline: ["Het overzicht kon niet worden geladen", "Controleer je internetverbinding en open de link opnieuw.", "Download Mamio"] },
+          "pl": { ended: ["Ten link już nie działa", "Poproś o nowy link z aplikacji Mamio.", "Pobierz Mamio"], offline: ["Nie udało się wczytać podsumowania", "Sprawdź połączenie z internetem i otwórz link ponownie.", "Pobierz Mamio"] },
+          "pt": { ended: ["Este link já não funciona", "Pede um novo a partir da app Mamio.", "Obter a Mamio"], offline: ["Não foi possível carregar o resumo", "Verifica a tua ligação à internet e volta a abrir o link.", "Obter a Mamio"] },
+          "pt-BR": { ended: ["Este link não funciona mais", "Peça um novo pelo app Mamio.", "Baixe o Mamio"], offline: ["Não foi possível carregar o resumo", "Verifique sua conexão com a internet e abra o link novamente.", "Baixe o Mamio"] },
+          "ro": { ended: ["Acest link nu mai funcționează", "Cere unul nou din aplicația Mamio.", "Descarcă Mamio"], offline: ["Rezumatul nu a putut fi încărcat", "Verifică conexiunea la internet și deschide din nou linkul.", "Descarcă Mamio"] },
+          "ru": { ended: ["Эта ссылка больше не работает", "Попросите новую ссылку из приложения Mamio.", "Скачать Mamio"], offline: ["Не удалось загрузить сводку", "Проверьте подключение к интернету и откройте ссылку ещё раз.", "Скачать Mamio"] },
+          "sv": { ended: ["Länken fungerar inte längre", "Be om en ny länk från appen Mamio.", "Hämta Mamio"], offline: ["Det gick inte att läsa in sammanfattningen", "Kontrollera internetanslutningen och öppna länken igen.", "Hämta Mamio"] },
+          "sw": { ended: ["Kiungo hiki hakifanyi kazi tena", "Omba kiungo kipya kutoka kwenye programu ya Mamio.", "Pata Mamio"], offline: ["Imeshindikana kupakia muhtasari", "Angalia muunganisho wako wa intaneti kisha ufungue kiungo tena.", "Pata Mamio"] },
+          "th": { ended: ["ลิงก์นี้ใช้งานไม่ได้แล้ว", "ขอลิงก์ใหม่ที่ส่งจากแอป Mamio", "ดาวน์โหลด Mamio"], offline: ["โหลดสรุปไม่สำเร็จ", "ตรวจสอบการเชื่อมต่ออินเทอร์เน็ตแล้วเปิดลิงก์อีกครั้ง", "ดาวน์โหลด Mamio"] },
+          "tr": { ended: ["Bu link artık çalışmıyor", "Mamio uygulamasından yeni bir link iste.", "Mamio'yu indir"], offline: ["Özet yüklenemedi", "İnternet bağlantını kontrol edip linki tekrar aç.", "Mamio'yu indir"] },
+          "uk": { ended: ["Це посилання більше не працює", "Попросіть нове посилання із застосунку Mamio.", "Завантажити Mamio"], offline: ["Не вдалося завантажити підсумок", "Перевірте з’єднання з інтернетом і відкрийте посилання ще раз.", "Завантажити Mamio"] },
+          "vi": { ended: ["Link này không còn hoạt động", "Hãy xin link mới gửi từ ứng dụng Mamio.", "Tải Mamio"], offline: ["Không tải được bản tóm tắt", "Hãy kiểm tra kết nối internet rồi mở lại link.", "Tải Mamio"] },
+          "zh-Hans": { ended: ["此链接已失效", "请对方从 Mamio App 重新发送链接。", "获取 Mamio"], offline: ["无法加载概览", "请检查网络连接后重新打开链接。", "获取 Mamio"] },
+          "zh-Hant": { ended: ["此連結已失效", "請對方從 Mamio App 重新傳送連結。", "取得 Mamio"], offline: ["無法載入摘要", "請檢查網路連線後重新開啟連結。", "取得 Mamio"] }
         };
 
         var app = document.getElementById("app");
@@ -90,16 +120,28 @@
         }
         function str(v) { return typeof v === "string" ? v : ""; }
 
-        function decode(hash) {
-          var body = hash.replace(/^#/, "");
-          if (body.indexOf("v1.") !== 0) return null;
-          var b64 = body.slice(3).replace(/-/g, "+").replace(/_/g, "/");
-          while (b64.length % 4) b64 += "=";
+        function bytes(b64) {
+          var bin = atob(b64.replace(/-/g, "+").replace(/_/g, "/"));
+          var out = new Uint8Array(bin.length);
+          for (var i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+          return out;
+        }
+
+        // The summary, or null when the link is broken, unknown or no longer shared. Rejects when
+        // the server cannot be reached.
+        async function load() {
+          var link = /^#([0-9a-f]{32})\.([\w-]{22})$/.exec(location.hash);
+          if (!link) return null;
+          var response = await fetch(DOCS + link[1] + "?mask.fieldPaths=d", { cache: "no-store" });
+          if (response.status === 404) return null;
+          if (!response.ok) throw new Error("HTTP " + response.status);
+          var data = (await response.json()).fields.d.stringValue;
+          if (!data) return null;
           try {
-            var bin = atob(b64);
-            var bytes = new Uint8Array(bin.length);
-            for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
-            var s = JSON.parse(new TextDecoder("utf-8", { fatal: true }).decode(bytes));
+            var sealed = bytes(data);
+            var key = await crypto.subtle.importKey("raw", bytes(link[2]), "AES-GCM", false, ["decrypt"]);
+            var plain = await crypto.subtle.decrypt({ name: "AES-GCM", iv: sealed.subarray(0, 12) }, key, sealed.subarray(12));
+            var s = JSON.parse(new TextDecoder().decode(plain));
             if (!s || s.v !== 1 || typeof s.at !== "number" || !Array.isArray(s.stats) || !Array.isArray(s.latest) ||
                 !Array.isArray(s.plan) || !Array.isArray(s.entries) || !s.l || typeof s.l !== "object") return null;
             return s;
@@ -108,13 +150,23 @@
           }
         }
 
-        function showBroken() {
-          var code = (navigator.language || "en").slice(0, 2);
-          var t = BROKEN[code] || BROKEN.en;
-          document.documentElement.lang = BROKEN[code] ? code : "en";
+        function showMessage(kind) {
+          var wanted = navigator.language || "en";
+          if (/^zh/i.test(wanted)) wanted = /hant|tw|hk|mo/i.test(wanted) ? "zh-Hant" : "zh-Hans";
+          var lang = MESSAGES[wanted] ? wanted : MESSAGES[wanted.slice(0, 2)] ? wanted.slice(0, 2) : "en";
+          var t = MESSAGES[lang][kind];
+          setLang(lang);
+          document.title = t[0] + " – Mamio";
+          app.textContent = "";
           app.appendChild(el("h1", null, t[0]));
           app.appendChild(el("p", "sub", t[1]));
           cta.textContent = t[2];
+          footer.textContent = "";
+        }
+
+        function setLang(lang) {
+          document.documentElement.lang = lang;
+          document.documentElement.dir = /^(ar|he)\b/.test(lang) ? "rtl" : "ltr";
         }
 
         function render(s) {
@@ -122,8 +174,8 @@
           try { new Intl.DateTimeFormat(lang); } catch (e) { lang = "en"; }
           var tz = typeof s.tz === "number" ? s.tz : 0;
           var l = s.l;
-          document.documentElement.lang = lang;
-          if (/^(ar|he)\b/.test(lang)) document.documentElement.dir = "rtl";
+          setLang(lang);
+          app.textContent = "";
           document.title = str(s.title) + " – Mamio";
 
           // Clock times are shown on the sender's clock (UTC shifted by their offset).
@@ -172,7 +224,7 @@
             line.appendChild(el("div", "time", when));
             var main = el("div", "main");
             main.appendChild(el("div", "label", str(r.label)));
-            if (r.text) main.appendChild(el("div", "text", str(r.text)));
+            if (r.text) main.appendChild(el("div", "text")).appendChild(el("bdi", null, str(r.text)));
             if (withAgo && typeof r.at === "number") main.appendChild(el("div", "ago", ago(r.at)));
             line.appendChild(main);
             return line;
@@ -207,13 +259,25 @@
           footer.textContent = str(l.footer);
         }
 
-        function start() {
-          while (app.firstChild) app.removeChild(app.firstChild);
-          var snapshot = decode(location.hash);
-          if (snapshot) render(snapshot); else showBroken();
+        var shown = null;
+        var latest = 0;
+        async function refresh() {
+          var mine = ++latest;
+          try {
+            var summary = await load();
+            if (mine !== latest) return; // a newer refresh owns the page
+            shown = summary;
+            if (shown) render(shown); else showMessage("ended");
+          } catch (e) {
+            if (mine !== latest) return;
+            // A failed refresh keeps what is on screen; its "x minutes ago" lines still move on.
+            if (shown) render(shown); else showMessage("offline");
+          }
         }
-        window.addEventListener("hashchange", start);
-        start();
+        window.addEventListener("hashchange", function () { shown = null; refresh(); });
+        document.addEventListener("visibilitychange", function () { if (!document.hidden) refresh(); });
+        setInterval(function () { if (shown && !document.hidden) refresh(); }, REFRESH_MS);
+        refresh();
       })();
     </script>
   </body>
