@@ -133,9 +133,25 @@
 
       <h2>Google Firebase</h2>
       <p>
-        Mamio includes the Google Firebase SDK. Firebase Analytics data collection is turned off in the
-        app: Mamio does not log analytics events, and no analytics data, advertising ID, or vendor ID is
-        sent to Firebase. If you use the partner link, its encrypted summary is stored in Google Cloud
+        <strong>Firebase Analytics.</strong> Mamio uses Firebase Analytics to understand which features are
+        used. Google receives app usage events (for example, app opens, that the solids page was opened, or
+        how many foods were in a saved solids entry), device information such as model, OS version, language
+        and approximate region, device and app identifiers, and the same anonymous, randomly generated app
+        user ID that RevenueCat uses. We do not send names, notes, photos, or the content of your health
+        records.
+      </p>
+      <p>
+        App versions before 5.20.0 also sent which illness guide was used when illness mode was started or
+        ended, and for how many days. Version 5.20.0 and later do not send this.
+      </p>
+      <p>
+        <strong>Firebase Crashlytics.</strong> From version 5.20.0, Mamio can send crash reports (error message,
+        technical trace, device model, OS and app version, and an installation ID) so we can fix bugs. Where
+        the GDPR applies, this only happens if you agree in the consent form. You can change your choice under
+        Settings &gt; Privacy &amp; cookie settings.
+      </p>
+      <p>
+        <strong>Firestore.</strong> If you use the partner link, its encrypted summary is stored in Google Cloud
         Firestore; otherwise Mamio does not use Firebase to store or sync your baby care data. Google's
         privacy information for Firebase is available at
         <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.
@@ -154,7 +170,7 @@
       <h2>Third-party services at a glance</h2>
       <ul>
         <li>Google AdMob (free version only): ads, ad measurement, consent via UMP. <a href="https://policies.google.com/privacy">Privacy Policy</a> · <a href="https://support.google.com/admob/answer/6128543">Data practices</a></li>
-        <li>Google Firebase: SDK included, analytics collection disabled. <a href="https://firebase.google.com/support/privacy">Privacy &amp; security</a></li>
+        <li>Google Firebase: app usage analytics, crash reports, and storage of the encrypted partner summary. <a href="https://firebase.google.com/support/privacy">Privacy &amp; security</a></li>
         <li>RevenueCat: purchase validation and Pro status. <a href="https://www.revenuecat.com/privacy">Privacy Policy</a></li>
         <li>Apple App Store / Google Play: payment processing under their own privacy policies.</li>
       </ul>
@@ -194,7 +210,7 @@
         backup file.
       </p>
       <p>
-        Data collected by Google AdMob and RevenueCat is retained under their own retention policies. Purchase
+        Data collected by Google AdMob, Google Firebase, and RevenueCat is retained under their own retention policies. Purchase
         records are also kept by Apple / Google as required for billing. To request deletion of data held by
         RevenueCat for your anonymous app user ID, or for any privacy question, contact us at the address
         below and we will help.
