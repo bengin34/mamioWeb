@@ -38,3 +38,8 @@ Left: THIN landing HTML (432, MEN-1549); native review of translations; CJK shor
 - Crawl detail: THIN 432→428; duplicate title 1, description 1; short descriptions 59; `/impressum/` 1. No new regression.
 - Page 2: 7 query/page rows (≥20 impr, position 8–20): cluster feeding ja/cs/ro/sv/vi; wake windows el/vi. vi cluster 67 impr; vi wake 27.
 - No rewrite: query intent already in title/H1/intro; zero-CTR, high-position rows are brand queries. GSC site totals from daily, not truncated query rows.
+
+## 2026-12-27 (MEN-4592)
+- GSC: page indexing 1143 indexed · 92 not (redirect 10, noindex 1, discovered 70, crawled 10, duplicate canonical 1)
+- Fixed: `/` canonical + home x-default → `/en/`, `/` out of sitemap (Google had chosen `/` over `/en/`)
+- Left: 1) MEN-1549 THIN 2) discovered 70 (Google-side)
