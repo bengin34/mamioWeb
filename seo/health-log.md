@@ -29,3 +29,12 @@ Page-2 (pos 8-20, ≥20 impr): same set as 12-15 (en solids pos 8-9.6 already an
 Low CTR: brand query only. Not a title problem.
 Fixed: nothing (log only).
 Left: THIN landing HTML (432, MEN-1549); native review of translations; CJK short descriptions (normal); `/` vs `/en/` dup (x-default); `/impressum/` noindex by design.
+
+## 2026-12-27 (MEN-4557)
+- Crawl: 1269 URLs. FATAL 0 · REVENUE 430 · FLUFF 60
+- GSC: 133 clicks · 10955 impr | 2026-11-27..2026-12-24
+- Fixed: nothing
+- Left: 1) MEN-1549 THIN 428 2) `/`/`/en/` duplicate title/description (x-default) 3) CJK short descriptions 4) `/impressum/` noindex
+- Crawl detail: THIN 432→428; duplicate title 1, description 1; short descriptions 59; `/impressum/` 1. No new regression.
+- Page 2: 7 query/page rows (≥20 impr, position 8–20): cluster feeding ja/cs/ro/sv/vi; wake windows el/vi. vi cluster 67 impr; vi wake 27.
+- No rewrite: query intent already in title/H1/intro; zero-CTR, high-position rows are brand queries. GSC site totals from daily, not truncated query rows.
