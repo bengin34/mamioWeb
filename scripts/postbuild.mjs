@@ -775,4 +775,4 @@ const blogSitemapRoutes = [
   })),
 ];
 
-await writeFile(join(distDir, 'sitemap.xml'), renderSitemap([rootRoute, ...homeRoutes, ...seoRoutes, ...blogSitemapRoutes, ...staticRoutes]));
+await writeFile(join(distDir, 'sitemap.xml'), renderSitemap([...homeRoutes, ...seoRoutes, ...blogSitemapRoutes, ...staticRoutes]));

@@ -2133,8 +2133,9 @@ export function getLocaleFromPath(pathname = '/') {
   return localeKeys.includes(firstSegment) ? firstSegment : 'en';
 }
 
-export function getCanonical(lang, isRoot = false) {
-  return isRoot ? `${DOMAIN}/` : `${DOMAIN}${locales[lang].path}`;
+// `/` serves the English home and redirects by browser language, so `/en/` is its canonical.
+export function getCanonical(lang) {
+  return `${DOMAIN}${locales[lang].path}`;
 }
 
 export function getSeoPagePath(pageId, lang) {
@@ -2163,7 +2164,7 @@ export function getRouteCanonical(route) {
   if (route.kind === 'seoPage') {
     return `${DOMAIN}${getSeoPagePath(route.pageId, route.lang)}`;
   }
-  return getCanonical(route.lang, route.isRoot);
+  return getCanonical(route.lang);
 }
 
 export function getRouteAlternates(route) {
@@ -2187,7 +2188,7 @@ export function getRouteAlternates(route) {
     })),
     {
       lang: 'x-default',
-      href: `${DOMAIN}/`,
+      href: getCanonical('en'),
     },
   ];
 }
