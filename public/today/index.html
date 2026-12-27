@@ -38,8 +38,8 @@
       .shared { color: var(--muted); font-size: 0.875rem; margin: 0.75rem 0 0; }
       .banner { margin: 1rem 0 0; padding: 0.75rem 1rem; border-radius: 12px; background: var(--warn-bg); color: var(--warn); font-weight: 700; font-size: 0.9rem; }
       .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(72px, 1fr)); gap: 0.5rem; margin: 1.25rem 0 0; }
-      .stat { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 0.75rem; text-align: center; }
-      .stat b { display: block; font-size: 1.25rem; font-weight: 800; }
+      .stat { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 0.75rem 0.4rem; text-align: center; }
+      .stat b { display: block; font-size: 1.15rem; font-weight: 800; }
       .stat span { color: var(--muted); font-size: 0.8rem; }
       h2 { font-size: 0.72rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); margin: 1.75rem 0 0.5rem; }
       .card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 0.25rem 1rem; }
@@ -156,6 +156,7 @@
           var lang = MESSAGES[wanted] ? wanted : MESSAGES[wanted.slice(0, 2)] ? wanted.slice(0, 2) : "en";
           var t = MESSAGES[lang][kind];
           setLang(lang);
+          document.title = t[0] + " – Mamio";
           app.textContent = "";
           app.appendChild(el("h1", null, t[0]));
           app.appendChild(el("p", "sub", t[1]));
@@ -223,7 +224,7 @@
             line.appendChild(el("div", "time", when));
             var main = el("div", "main");
             main.appendChild(el("div", "label", str(r.label)));
-            if (r.text) main.appendChild(el("div", "text", str(r.text)));
+            if (r.text) main.appendChild(el("div", "text")).appendChild(el("bdi", null, str(r.text)));
             if (withAgo && typeof r.at === "number") main.appendChild(el("div", "ago", ago(r.at)));
             line.appendChild(main);
             return line;
@@ -259,11 +260,16 @@
         }
 
         var shown = null;
+        var latest = 0;
         async function refresh() {
+          var mine = ++latest;
           try {
-            shown = await load();
+            var summary = await load();
+            if (mine !== latest) return; // a newer refresh owns the page
+            shown = summary;
             if (shown) render(shown); else showMessage("ended");
           } catch (e) {
+            if (mine !== latest) return;
             // A failed refresh keeps what is on screen; its "x minutes ago" lines still move on.
             if (shown) render(shown); else showMessage("offline");
           }
