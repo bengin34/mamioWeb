@@ -43,3 +43,11 @@ Left: THIN landing HTML (432, MEN-1549); native review of translations; CJK shor
 - GSC: page indexing 1143 indexed · 92 not (redirect 10, noindex 1, discovered 70, crawled 10, duplicate canonical 1)
 - Fixed: `/` canonical + home x-default → `/en/`, `/` out of sitemap (Google had chosen `/` over `/en/`)
 - Left: 1) MEN-1549 THIN 2) discovered 70 (Google-side)
+
+## 2027-01-02 (MEN-4730)
+- Crawl: 1268 URLs. FATAL 0 · REVENUE 428 · FLUFF 61
+- GSC: 143 clicks · 11467 impr | 2026-12-02..2026-12-29
+- Fixed: title/H1/intro answer query: /vi/blog/bu-don-cluster-feeding-nen-ghi-gi/, /vi/blog/khung-gio-thuc-cua-be/, /ja/blog/cluster-feeding-what-to-log/
+- Left: 1) MEN-1549 THIN 428 2) other page-2 rows (SEO queue) 3) CJK short descriptions
+- Page 2 before: vi cluster 64 impr pos 9.0; vi wake 29 pos 8.4; ja cluster 43 pos 9.4.
+- Not issues: `/` not in sitemap (MEN-4592); `/impressum/` noindex by design.
