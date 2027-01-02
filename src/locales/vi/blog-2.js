@@ -83,11 +83,11 @@ export default {
   },
   'cluster-feeding': {
     slug: `bu-don-cluster-feeding-nen-ghi-gi`,
-    metaTitle: `Bé bú dồn (cluster feeding): là gì và nên ghi gì | Blog Mamio`,
-    metaDescription: `Bé bú liên tục mỗi giờ vào buổi tối? Tìm hiểu bú dồn trông thế nào, vì sao nhật ký đơn giản giúp ích và nên ghi gì trong những đêm mệt lả.`,
-    title: `Bé bú dồn (cluster feeding): là gì và nên ghi lại những gì`,
+    metaTitle: `Cluster feeding là gì? Bé bú dồn và cách ghi cữ bú | Mamio`,
+    metaDescription: `Cluster feeding (bú dồn) là gì? Tìm hiểu cách ghi giờ bắt đầu và bên ngực khi các cữ bú sát nhau và biết khi nào nên hỏi nhân viên y tế.`,
+    title: `Cluster feeding là gì? Bé bú dồn và cách ghi cữ bú`,
     date: `2026-10-02`,
-    intro: `Nhiều bố mẹ gặp những buổi tối bé đòi bú hết lần này đến lần khác, đôi khi cứ 30 đến 60 phút một lần. Kiểu này thường được gọi là bú dồn (cluster feeding). Lúc đó có thể cảm giác như không bao giờ hết, và một nhật ký đơn giản giúp bạn thấy đó chỉ là một quãng có giới hạn trong ngày chứ không phải nếp mới.`,
+    intro: `Cluster feeding (bú dồn) là khi bé bú nhiều cữ sát nhau trong một khoảng thời gian, thường vào chiều hoặc tối. Bé có thể đòi bú hết lần này đến lần khác, đôi khi cứ 30 đến 60 phút một lần. Ghi giờ bắt đầu và bên ngực cho từng cữ giúp bạn nhìn lại buổi tối mà không phải đoán mò.`,
     sections: [
       {
         title: `Bú dồn thường trông như thế nào`,
@@ -218,11 +218,11 @@ export default {
   },
   'wake-windows': {
     slug: `khung-gio-thuc-cua-be`,
-    metaTitle: `Khung giờ thức của bé (wake windows): nhật ký giấc ngủ | Blog Mamio`,
-    metaDescription: `Khung giờ thức (wake windows) của bé là gì và nhật ký giấc ngủ đơn giản giúp bạn nhận ra nhịp của bé thế nào? Hướng dẫn nhẹ nhàng cho bố mẹ mệt mỏi.`,
-    title: `Khung giờ thức của bé (wake windows): nhật ký giấc ngủ giúp gì`,
+    metaTitle: `Wake window là gì? Khung giờ thức của bé | Mamio`,
+    metaDescription: `Wake window là gì? Ghi giờ bé thức dậy và lúc bắt đầu giấc ngủ tiếp theo để nhận ra nhịp thức ngủ riêng của bé, không cần theo bảng cứng nhắc.`,
+    title: `Wake window là gì? Khung giờ thức của bé`,
     date: `2026-10-05`,
-    intro: `Khung giờ thức (wake window) là khoảng thời gian bé thức giữa hai giấc ngủ. Bố mẹ thường nghe nói rằng cho bé ngủ ngày khớp với khung giờ thức sẽ làm ngày trôi êm hơn, nhưng các con số trên mạng không giống nhau và mỗi bé một khác. Một nhật ký giấc ngủ ngắn giúp bạn tìm ra nhịp riêng của bé nhà mình thay vì chạy theo một bảng biểu.`,
+    intro: `Wake window (khung giờ thức) là khoảng thời gian bé thức từ lúc tỉnh dậy đến khi bắt đầu giấc ngủ tiếp theo. Hãy ghi giờ bé thức dậy và giờ bắt đầu giấc ngủ kế tiếp để nhìn thấy khoảng thức của bé. Mỗi bé có nhịp riêng; nhật ký giúp bạn quan sát nhịp đó thay vì chạy theo một bảng biểu.`,
     sections: [
       {
         title: `Khung giờ thức là gì`,
