@@ -3,6 +3,8 @@
 Skills for every task: see the web rules in the shared AGENTS.md (`ecc:seo` always; `ecc:article-writing` + `ecc:brand-voice` for copy).
 
 ## Done
+- [x] MEN-4741: 3 guides (hunger cues, burping, newborn weight loss; en, de, fr, pt-br, tr).
+- [ ] MEN-4741 outcome check by 2027-03-03: GSC clicks for the 15 new URLs.
 - [x] MEN-4562: 5 recordkeeping guides (medication, vaccines, growth, food reactions, newborn screening; en, de, fr, pt-br, tr).
 - [ ] MEN-4562 outcome check by 2027-02-24: GSC clicks for the 25 new URLs.
 - [x] MEN-4525: 4 articles (safe sleep, breastfeeding latch, sun protection, diarrhoea; en, de, fr, pt-br, tr).

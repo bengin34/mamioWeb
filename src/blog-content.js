@@ -9,9 +9,9 @@ export const blogLangs = localeCodes.filter(
 );
 
 export const featureBlogPostIds = {
-  breastfeeding: ['breastfeeding-latch-and-positions', 'how-long-breastfeeding-session', 'breastfeeding-side-balance', 'newborn-feeds', 'breastfeeding-schedule', 'cluster-feeding', 'breast-milk-storage'],
-  feeding: ['baby-food-reaction-diary', 'newborn-feeds', 'breastfeeding-latch-and-positions', 'baby-spit-up-vs-vomiting-reflux', 'when-can-babies-drink-water', 'baby-constipation-signs-when-to-call', 'when-to-start-solids', 'solid-food-amounts-by-age', 'baby-led-weaning-vs-purees', 'bottle-amounts-by-age', 'pumping-schedule', 'how-long-breastfeeding-session', 'bottle-feeding-log', 'pumping-output-log', 'mixed-feeding-routine', 'breastfeeding-side-balance', 'starting-solids-log'],
-  bottleFeeding: ['bottle-amounts-by-age', 'bottle-feeding-log', 'newborn-feeds'],
+  breastfeeding: ['baby-hunger-cues', 'breastfeeding-latch-and-positions', 'how-long-breastfeeding-session', 'breastfeeding-side-balance', 'newborn-feeds', 'breastfeeding-schedule', 'cluster-feeding', 'breast-milk-storage'],
+  feeding: ['how-to-burp-a-baby', 'baby-hunger-cues', 'baby-food-reaction-diary', 'newborn-feeds', 'breastfeeding-latch-and-positions', 'baby-spit-up-vs-vomiting-reflux', 'when-can-babies-drink-water', 'baby-constipation-signs-when-to-call', 'when-to-start-solids', 'solid-food-amounts-by-age', 'baby-led-weaning-vs-purees', 'bottle-amounts-by-age', 'pumping-schedule', 'how-long-breastfeeding-session', 'bottle-feeding-log', 'pumping-output-log', 'mixed-feeding-routine', 'breastfeeding-side-balance', 'starting-solids-log'],
+  bottleFeeding: ['how-to-burp-a-baby', 'bottle-amounts-by-age', 'bottle-feeding-log', 'newborn-feeds'],
   pumping: ['pumping-schedule', 'pumping-output-log', 'newborn-feeds', 'breast-milk-storage'],
   mixedFeeding: ['mixed-feeding-routine', 'newborn-feeds', 'breastfeeding-side-balance'],
   diaper: ['baby-diarrhea-dehydration-when-to-call', 'diaper-color', 'wet-dirty-diapers', 'diaper-rash-care-when-to-call', 'baby-constipation-signs-when-to-call'],
@@ -21,7 +21,7 @@ export const featureBlogPostIds = {
   reminders: ['baby-vaccine-record-checklist', 'baby-medication-log-for-doctor', 'vaccine-medication-reminders', 'health-report-doctor'],
   reports: ['baby-medication-log-for-doctor', 'baby-growth-measurement-record', 'growth-doctor-report', 'health-report-doctor', 'doctor-visit-checklist'],
   development: ['tummy-time-progress', 'growth-doctor-report', 'doctor-visit-checklist'],
-  growthPercentiles: ['baby-growth-measurement-record', 'growth-doctor-report', 'doctor-visit-checklist', 'health-report-doctor'],
+  growthPercentiles: ['newborn-weight-loss-and-regain', 'baby-growth-measurement-record', 'growth-doctor-report', 'doctor-visit-checklist', 'health-report-doctor'],
   teething: ['doctor-visit-checklist', 'health-report-doctor'],
   potty: ['potty-training-readiness', 'how-to-potty-train-toddler', 'night-time-potty-training', 'wet-dirty-diapers', 'diaper-color'],
   babyExercises: ['tummy-time-progress', 'baby-sleep-first-months'],
