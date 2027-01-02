@@ -38,6 +38,7 @@ import babyGrowthMeasurementRecord from './baby-growth-measurement-record.js';
 import babyFoodReactionDiary from './baby-food-reaction-diary.js';
 import newbornScreeningResultsChecklist from './newborn-screening-results-checklist.js';
 import babyHungerCues from './baby-hunger-cues.js';
+import howToBurpABaby from './how-to-burp-a-baby.js';
 
 // Researched long-form guides. Each article lives in its own file and carries
 // every language it is published in (en, de, fr, pt-br, tr) plus its sources.
@@ -111,4 +112,5 @@ export const articles = {
   'baby-food-reaction-diary': babyFoodReactionDiary,
   'newborn-screening-results-checklist': newbornScreeningResultsChecklist,
   'baby-hunger-cues': babyHungerCues,
+  'how-to-burp-a-baby': howToBurpABaby,
 };
