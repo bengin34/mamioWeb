@@ -217,9 +217,9 @@ References:
 
 Narrow intents tied to a tracker page (GSC: narrow topics rank 7-10, broad health 50-80). No search-volume data. Deduped against existing slugs.
 
-- `baby-hunger-cues` (`breastfeeding`, `feeding`): "baby hunger cues"
-- `how-to-burp-a-baby` (`bottleFeeding`): "how to burp a baby"
-- `newborn-weight-loss-and-regain` (`growthPercentiles`): "newborn weight loss"
+- `baby-hunger-cues` (`breastfeeding`, `feeding`): "baby hunger cues" (done, MEN-4741)
+- `how-to-burp-a-baby` (`bottleFeeding`): "how to burp a baby" (done, MEN-4741)
+- `newborn-weight-loss-and-regain` (`growthPercentiles`): "newborn weight loss" (done, MEN-4741)
 - `how-to-prepare-baby-formula` (`bottleFeeding`): "how to prepare formula"
 - `is-baby-getting-enough-milk` (`breastfeeding`): "is my baby getting enough milk"
 - `cleaning-baby-bottles` (`bottleFeeding`): "how to sterilise baby bottles"
@@ -227,3 +227,12 @@ Narrow intents tied to a tracker page (GSC: narrow topics rank 7-10, broad healt
 - `combining-breast-and-bottle` (`mixedFeeding`): "how to introduce a bottle"
 - `baby-hiccups` (`feeding`): "baby hiccups"
 - `newborn-nail-care` (`health`): "how to cut baby nails"
+
+## MEN-4741 (2027-01-02)
+
+- 3 of 5 guides in en, de, fr, pt-br, tr (run time limit). Reviews: `docs/article-reviews/`.
+  - `baby-hunger-cues` (`breastfeeding`, `feeding`): "baby hunger cues"
+  - `how-to-burp-a-baby` (`bottleFeeding`, `feeding`): "how to burp a baby"
+  - `newborn-weight-loss-and-regain` (`growthPercentiles`): "newborn weight loss"
+- Rest of the topic backlog above stays open. No clinician or native-speaker review.
+- Outcome: GSC clicks for the 15 new URLs by 2027-03-03.

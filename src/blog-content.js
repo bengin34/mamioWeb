@@ -21,7 +21,7 @@ export const featureBlogPostIds = {
   reminders: ['baby-vaccine-record-checklist', 'baby-medication-log-for-doctor', 'vaccine-medication-reminders', 'health-report-doctor'],
   reports: ['baby-medication-log-for-doctor', 'baby-growth-measurement-record', 'growth-doctor-report', 'health-report-doctor', 'doctor-visit-checklist'],
   development: ['tummy-time-progress', 'growth-doctor-report', 'doctor-visit-checklist'],
-  growthPercentiles: ['baby-growth-measurement-record', 'growth-doctor-report', 'doctor-visit-checklist', 'health-report-doctor'],
+  growthPercentiles: ['newborn-weight-loss-and-regain', 'baby-growth-measurement-record', 'growth-doctor-report', 'doctor-visit-checklist', 'health-report-doctor'],
   teething: ['doctor-visit-checklist', 'health-report-doctor'],
   potty: ['potty-training-readiness', 'how-to-potty-train-toddler', 'night-time-potty-training', 'wet-dirty-diapers', 'diaper-color'],
   babyExercises: ['tummy-time-progress', 'baby-sleep-first-months'],
