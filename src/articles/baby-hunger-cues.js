@@ -28,7 +28,7 @@ export default {
         },
         {
           "title": "Early hunger cues",
-          "body": "Try to offer a feed when you notice the first signals. Not every suck or fuss means hunger, and you will get better at telling the difference.",
+          "body": "Try to offer a feed when you notice the first signals.",
           "list": [
             "Putting hands, fists or fingers to the mouth and sucking on them",
             "Turning the head towards the breast or bottle and opening the mouth (rooting)",

@@ -19,7 +19,7 @@ export default {
         'How to burp a baby during and after feeds: three positions to try, what to do if no burp comes, how to handle spit-up, and when to call a doctor.',
         'How to burp a baby: positions, timing and spit-up',
       ),
-      intro: 'Babies can swallow air while they feed, which can leave them fussy. It happens with breast and bottle, but is seen more often with the bottle.',
+      intro: 'Babies can swallow air while they feed, which can leave them fussy. It happens at the breast too, but more often with a bottle.',
       sections: [
         {
           title: 'When to burp: during and after feeds',
@@ -123,7 +123,7 @@ export default {
     fr: {
       ...meta(
         'Faire roter bébé : positions et bons moments | Mamio',
-        'Comment faire faire son rot à bébé pendant et après la tétée ou le biberon, que faire s’il ne vient pas, les régurgitations et quand consulter.',
+        'Comment faire roter bébé pendant et après la tétée ou le biberon, que faire si le rot ne vient pas, quoi faire en cas de régurgitations et quand consulter.',
         'Comment faire roter bébé : positions, moments et régurgitations',
       ),
       intro: 'Le rot permet à bébé d’évacuer l’air avalé en tétant. Il n’est pas systématique, surtout en cas d’allaitement maternel.',
@@ -219,7 +219,7 @@ export default {
     },
     tr: {
       ...meta(
-        'Bebeğin gazı nasıl çıkarılır? | Mamio',
+        'Bebeğin gazı nasıl çıkarılır? Pozisyon ve süre | Mamio',
         'Emzirme sonrası bebeğin gazını çıkarma: dik tutma pozisyonu, ne kadar beklenir, gaz çıkmazsa ne yapılır, kusmada ne zaman doktora başvurulur.',
         'Bebeğin gazı nasıl çıkarılır? Pozisyon, süre ve kusma',
       ),
