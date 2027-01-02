@@ -9,8 +9,8 @@ export const blogLangs = localeCodes.filter(
 );
 
 export const featureBlogPostIds = {
-  breastfeeding: ['breastfeeding-latch-and-positions', 'how-long-breastfeeding-session', 'breastfeeding-side-balance', 'newborn-feeds', 'breastfeeding-schedule', 'cluster-feeding', 'breast-milk-storage'],
-  feeding: ['baby-food-reaction-diary', 'newborn-feeds', 'breastfeeding-latch-and-positions', 'baby-spit-up-vs-vomiting-reflux', 'when-can-babies-drink-water', 'baby-constipation-signs-when-to-call', 'when-to-start-solids', 'solid-food-amounts-by-age', 'baby-led-weaning-vs-purees', 'bottle-amounts-by-age', 'pumping-schedule', 'how-long-breastfeeding-session', 'bottle-feeding-log', 'pumping-output-log', 'mixed-feeding-routine', 'breastfeeding-side-balance', 'starting-solids-log'],
+  breastfeeding: ['baby-hunger-cues', 'breastfeeding-latch-and-positions', 'how-long-breastfeeding-session', 'breastfeeding-side-balance', 'newborn-feeds', 'breastfeeding-schedule', 'cluster-feeding', 'breast-milk-storage'],
+  feeding: ['baby-hunger-cues', 'baby-food-reaction-diary', 'newborn-feeds', 'breastfeeding-latch-and-positions', 'baby-spit-up-vs-vomiting-reflux', 'when-can-babies-drink-water', 'baby-constipation-signs-when-to-call', 'when-to-start-solids', 'solid-food-amounts-by-age', 'baby-led-weaning-vs-purees', 'bottle-amounts-by-age', 'pumping-schedule', 'how-long-breastfeeding-session', 'bottle-feeding-log', 'pumping-output-log', 'mixed-feeding-routine', 'breastfeeding-side-balance', 'starting-solids-log'],
   bottleFeeding: ['bottle-amounts-by-age', 'bottle-feeding-log', 'newborn-feeds'],
   pumping: ['pumping-schedule', 'pumping-output-log', 'newborn-feeds', 'breast-milk-storage'],
   mixedFeeding: ['mixed-feeding-routine', 'newborn-feeds', 'breastfeeding-side-balance'],

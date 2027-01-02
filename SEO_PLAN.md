@@ -212,3 +212,18 @@ References:
   - `newborn-screening-results-checklist` (`health`): "newborn screening results checklist"; official result and follow-up remain with care team.
 - Topic selection: five distinct recordkeeping intents; existing guides cover clinical signs, feeding amounts and broad visit preparation.
 - Outcome: GSC clicks for the 25 new URLs by 2027-02-24.
+
+## Topic backlog (added MEN-4741, 2027-01-02)
+
+Narrow intents tied to a tracker page (GSC: narrow topics rank 7-10, broad health 50-80). No search-volume data. Deduped against existing slugs.
+
+- `baby-hunger-cues` (`breastfeeding`, `feeding`): "baby hunger cues"
+- `how-to-burp-a-baby` (`bottleFeeding`): "how to burp a baby"
+- `newborn-weight-loss-and-regain` (`growthPercentiles`): "newborn weight loss"
+- `how-to-prepare-baby-formula` (`bottleFeeding`): "how to prepare formula"
+- `is-baby-getting-enough-milk` (`breastfeeding`): "is my baby getting enough milk"
+- `cleaning-baby-bottles` (`bottleFeeding`): "how to sterilise baby bottles"
+- `waking-newborn-to-feed` (`feeding`): "should I wake my newborn to feed"
+- `combining-breast-and-bottle` (`mixedFeeding`): "how to introduce a bottle"
+- `baby-hiccups` (`feeding`): "baby hiccups"
+- `newborn-nail-care` (`health`): "how to cut baby nails"
